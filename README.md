@@ -1,5 +1,5 @@
 # Paper Visual Review V4
-
+已经改名为PaperTutor！
 把完整学术 PDF 做成中文图文教材，支持全文精读、公式推导和独立审稿；报告有原图证据、教学图、物理页溯源、Markdown 和离线 HTML。核心 Python 引擎与已验收 Codex 版同源。先修、机制、逐图、字数与图数、独立盲读门槛均未降低。
 
 - **黄金样稿：** [非生物磷脂代谢网络精读 · 公开静态版](skills/paper-visual-review/references/v4/examples/golden/user-approved-fracassi-20261215.htm)。GitHub 源码视图不执行 HTML，下载文件再离线打开。本版保留教学正文和 20 个 SVG 教学节点，检索图和论文原图裁切不随公开仓库再分发；说明和出处仍在原位置。原始导出的脚本、会话元数据、验证码截图均不入库。
