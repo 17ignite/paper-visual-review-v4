@@ -1,0 +1,12 @@
+{
+  "schema_version": 4,
+  "example_only": true,
+  "paper_id": null,
+  "job_id": null,
+  "mode": "read",
+  "source_sha256": null,
+  "concepts": [{"id":"C1","term":"食物单体","level":"L4","depends_on":[],"definition_location":"02 前置知识","source_locator":"PDF p.4–6","required":true}],
+  "units": [{"id":"U1","location":"06 核心机制｜一阶自催化","required":true,"source_locator":"PDF p.6 Eq.4","reference_ids":["01"],"reference_practice":"显示实际物质数目与每步反应","concept_ids":["C1"],"reader_question":"二聚体如何增加？","initial_state":"1个A2和2个A1","operations":["A2+A1→A3","A3+A1→A4","A4→2A2"],"intermediate_states":["A3+剩余1个A1","A4"],"output":"2个A2","why":"物质总量守恒而二聚体数增加","visual_ids":["V1"],"required_question_types":["process","why"],"status":"planned"}],
+  "visual_extensions": [{"id":"V1","visual_role":"state_transition","question_answered":"每轮二聚体如何增殖？","observable_content":"两个蓝单体与两个橙单体组成四聚体并分成两个二聚体","basis":"Eq.4 教学重绘","status":"planned","asset_path":null,"sha256":null}],
+  "exceptions": []
+}

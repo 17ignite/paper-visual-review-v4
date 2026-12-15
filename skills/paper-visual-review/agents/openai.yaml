@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文图文教材"
+  short_description: "V4分章教学精读、深度推导与独立审稿，含强参考、实际状态图、批量与离线阅读"
+  default_prompt: "使用 $paper-visual-review 完整阅读指定PDF，以read模式编写中文图文教材。先加载V4强参考并逐章生成、观察新图、闭卷复核，再输出到指定目录。"

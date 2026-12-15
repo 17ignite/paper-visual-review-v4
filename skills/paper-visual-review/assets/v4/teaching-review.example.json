@@ -1,0 +1,21 @@
+{
+  "schema_version":4,
+  "example_only":true,
+  "paper_id":null,
+  "job_id":null,
+  "draft_sha256":null,
+  "teaching_plan_sha256":null,
+  "visual_plan_sha256":null,
+  "asset_sha256":{},
+  "reviewer_mode":"not_performed",
+  "unit_reviews":[{"unit_id":"U1","selected_reference_ids":["01"],"reference_practice":"显示反应前后真实数量","questions":[{"question_id":"Q1","question_type":"process","prompt":"给定2个A2与4个A1，列出一轮后数量和理由。","prerequisite_ids":["C1"],"reader_answer":null,"evidence":[{"report_location":null,"quote":null,"image_path":null,"image_sha256":null}],"result":"not_checked","reason":null}],"status":"not_checked"}],
+  "visual_reviews":[{"visual_id":"V1","asset_path":null,"asset_sha256":null,"actual_observation":null,"visual_role":"state_transition","scientific_check":null,"status":"not_checked"}],
+  "blocking_issues":[],
+  "revision_history":[],
+  "scientific_review":{"status":"not_checked","source_evidence":[]},
+  "structural_pass":false,
+  "teaching_reviewed":false,
+  "human_review_status":"pending",
+  "human_feedback":null,
+  "limitations":["仅为字段示例，未进行任何真实复核。"]
+}

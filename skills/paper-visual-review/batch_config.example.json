@@ -1,0 +1,15 @@
+{
+  "input_paths": [
+    "D:/Papers/Input"
+  ],
+  "output_dir": "D:/论文精读",
+  "mode": "read",
+  "recursive": false,
+  "resume": true,
+  "retry_failed": true,
+  "force": false,
+  "concurrency": 1,
+  "html": true,
+  "zip": false,
+  "research_context": null
+}

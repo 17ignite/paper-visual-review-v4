@@ -1,0 +1,49 @@
+{
+  "schema_version": 3,
+  "example_only": true,
+  "checks": {
+    "scientific": false,
+    "figures": false,
+    "visual_desktop": false,
+    "visual_narrow": false,
+    "offline": false,
+    "md_html_consistent": false
+  },
+  "content_review": {
+    "structure": false,
+    "background": false,
+    "terms": false,
+    "knowledge_dependencies": false,
+    "mechanisms": false,
+    "visual_coverage": false,
+    "source_display": false,
+    "formula_explanations": false,
+    "evidence_explained": false,
+    "readability": false
+  },
+  "content_review_notes": [
+    {
+      "check": "terms",
+      "status": "not_checked",
+      "question": "食物在本文中具体指什么？",
+      "report_location": null,
+      "source_location": null,
+      "finding": null,
+      "revision": null
+    }
+  ],
+  "comprehension_questions": [
+    {
+      "question": "Figure 1 的纵轴为何不是增长速度？",
+      "report_location": null,
+      "result": "not_checked",
+      "revision": null
+    }
+  ],
+  "visual_review": [],
+  "formula_review": [],
+  "exceptions": [],
+  "limitations": [
+    "模板未执行任何实际检查，不能提交为通过。"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "synthetic_preview@1440": {
+    "images": 2,
+    "failedImages": 0,
+    "math": 1,
+    "scripts": 0,
+    "width": 1440,
+    "contentWidth": 1440,
+    "h4": 0,
+    "svg": 0,
+    "external": [],
+    "request_failures": [],
+    "sha256": "5fdc24012eee34394140dd6f147f1acb03e92aebe35b2042588d26413ff1f8e4"
+  },
+  "synthetic_preview@390": {
+    "images": 2,
+    "failedImages": 0,
+    "math": 1,
+    "scripts": 0,
+    "width": 390,
+    "contentWidth": 390,
+    "h4": 0,
+    "svg": 0,
+    "external": [],
+    "request_failures": [],
+    "sha256": "5fdc24012eee34394140dd6f147f1acb03e92aebe35b2042588d26413ff1f8e4"
+  }
+}

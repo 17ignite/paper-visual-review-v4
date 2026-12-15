@@ -1,0 +1,35 @@
+{
+  "author": {
+    "name": "Ignite"
+  },
+  "description": "完整阅读已上传的学术 PDF，按 Paper Visual Review V4 输出中文图文教材、深度推导或独立审稿；支持原图溯源、教学配图、黄金密度与离线交付。 此公开构建含静态黄金参考；第三方原图不随包分发。",
+  "interface": {
+    "brandColor": "#24596C",
+    "capabilities": [
+      "Academic PDF review",
+      "Teaching figures",
+      "Evidence traceability",
+      "Offline Markdown and HTML"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/pvr-icon.svg",
+    "defaultPrompt": [
+      "完整阅读我上传的 PDF，按 V4 生成带原图证据、教学图和来源页码的中文图文教材。",
+      "先做网页端运行探针，回传实际生成的检查 JSON，不把合成测试当作论文验收。"
+    ],
+    "developerName": "Ignite",
+    "displayName": "Paper Visual Review V4",
+    "logo": "./assets/pvr-icon.svg",
+    "longDescription": "面向非本专业读者的中文图文教材。支持全文精读、公式推导、独立审稿、图表物理页证据及离线交付。仅处理已上传或明确授权的文件；执行脚本需要当前会话能读取 Skill 资源且满足 Python 依赖，无法读取本机文件。不会连接外部服务。",
+    "shortDescription": "全文读论文，制作可复核图文教材"
+  },
+  "keywords": [
+    "research",
+    "pdf",
+    "education",
+    "paper-review"
+  ],
+  "name": "paper-visual-review-v4",
+  "skills": "./skills/",
+  "version": "4.0.1-public.1"
+}

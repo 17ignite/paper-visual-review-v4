@@ -1,0 +1,28 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "dependencies": {
+    "PyMuPDF": {
+      "found": "1.28.2",
+      "want": "1.28.2",
+      "ready": true
+    },
+    "markdown-it-py": {
+      "found": "4.0.0",
+      "want": "4.0.0",
+      "ready": true
+    },
+    "latex2mathml": {
+      "found": "3.81.1",
+      "want": "3.81.1",
+      "ready": true
+    },
+    "Pillow": {
+      "found": "12.3.0",
+      "want": ">=10,<13",
+      "ready": true
+    }
+  },
+  "ready": true
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": 3,
+  "example_only": true,
+  "paper_id": "EXAMPLE_REPLACE",
+  "mode": "read",
+  "status": "planned",
+  "concepts": [
+    {
+      "id": "C001",
+      "term": "单体与聚合物",
+      "level": "L4",
+      "depends_on": [],
+      "location": "02 前置知识",
+      "visual_required": true,
+      "status": "planned"
+    },
+    {
+      "id": "C002",
+      "term": "质量作用定律",
+      "level": "L4",
+      "depends_on": [
+        "C001"
+      ],
+      "location": "02 前置知识",
+      "visual_required": true,
+      "status": "planned"
+    }
+  ],
+  "source_inventory": [
+    {
+      "id": "S001",
+      "source_document": "main",
+      "pdf_page": 7,
+      "source_label": "Figure 1",
+      "kind": "figure",
+      "required": true,
+      "status": "planned",
+      "visual_ids": [
+        "V001"
+      ]
+    }
+  ],
+  "formula_inventory": [
+    {
+      "id": "F001",
+      "source_document": "main",
+      "pdf_page": 6,
+      "source_label": "K definition following Eq. (6)",
+      "required": true,
+      "status": "planned",
+      "visual_ids": [
+        "V003"
+      ],
+      "explanation_location": "06 核心机制"
+    }
+  ],
+  "mechanisms": [
+    {
+      "id": "M001",
+      "name": "一阶自催化",
+      "location": "06 核心机制",
+      "visual_required": true,
+      "status": "planned",
+      "visual_ids": [
+        "V002"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "id": "V001",
+      "subtype": "original_figure",
+      "required": true,
+      "goal": "读出相对组成分布",
+      "source_ids": [
+        "S001"
+      ],
+      "location": "07 实验设计与结果",
+      "tool": "pdf_crop",
+      "visual_role": "annotated_source",
+      "question_answered": "Figure 1 的轴和组成分布表示什么？",
+      "observable_content": "保留横轴长度、纵轴权重和两组 K 条件",
+      "status": "planned",
+      "asset_path": null,
+      "exception_reason": null
+    },
+    {
+      "id": "V002",
+      "subtype": "mechanism",
+      "required": true,
+      "goal": "三步反应如何净增一个二聚体",
+      "source_ids": [
+        "M001",
+        "C001"
+      ],
+      "location": "06 核心机制",
+      "tool": "programmatic",
+      "visual_role": "state_transition",
+      "question_answered": "三个反应怎样净增加一个 A2？",
+      "observable_content": "每一步分子链和单体数量，最后由一个 A2 变成两个",
+      "status": "planned",
+      "asset_path": null,
+      "exception_reason": null
+    },
+    {
+      "id": "V003",
+      "subtype": "original_formula",
+      "required": true,
+      "goal": "展示 K 原始定义",
+      "source_ids": [
+        "F001"
+      ],
+      "location": "06 核心机制",
+      "tool": "pdf_crop",
+      "visual_role": "annotated_source",
+      "question_answered": "K 的原始定义是什么？",
+      "observable_content": "原公式、符号与上下文",
+      "status": "planned",
+      "asset_path": null,
+      "exception_reason": null
+    }
+  ],
+  "exceptions": [],
+  "revision_notes": [
+    "此为字段示例，未执行、不是完整 Virgo 计划；C002 等尚需补齐对应图。实际执行替换全部示例字段。"
+  ]
+}

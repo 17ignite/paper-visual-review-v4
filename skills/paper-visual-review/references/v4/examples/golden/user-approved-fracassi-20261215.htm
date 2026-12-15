@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/><title>黄金教学样稿 · 公开静态版</title><style>body{max-width:880px;margin:auto;padding:18px;font:16px/1.65 system-ui,sans-serif;color:#182a35}img,svg{max-width:100%;height:auto}td,th{border:1px solid #888;padding:6px}table{border-collapse:collapse}pre{white-space:pre-wrap}</style></head><body><aside>用户认可的黄金样稿公开版。保留章节正文与 20 个非界面 SVG 教学节点；第三方嵌图只标来源，不随仓库分发；不把黄金样稿当作科学事实来源。</aside><div class="md" data-message-id="4714405c-4fe1-4a43-9a7c-6a3543e13a3e"><h3>论文精读｜非生物磷脂代谢网络如何使人工细胞膜具有可塑性</h3>
+<p><em>Paper Visual Review V4 · 中文可视化精读</em></p>
+<p>本次重新从论文原文出发，不继承此前对这篇论文的分析结论。以高中生能够理解核心机制为教学标准，逐级解释必要知识，结合论文原图与教学示意图讲解实验，最后区分实验事实、作者解释和潜在研究方向。</p>
+<h4>01 论文基本信息</h4>
+<div><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>英文原题</td>
+<td>An Abiotic Phospholipid Metabolic Network Facilitates Membrane Plasticity in Artificial Cells</td>
+</tr>
+<tr>
+<td>中文译名</td>
+<td>非生物磷脂代谢网络促进人工细胞膜的可塑性</td>
+</tr>
+<tr>
+<td>作者</td>
+<td>Alessandro Fracassi、Andrés Seoane、Roberto J. Brea、Neal K. Devaraj</td>
+</tr>
+<tr>
+<td>研究机构</td>
+<td>加州大学圣迭戈分校、拉科鲁尼亚大学</td>
+</tr>
+<tr>
+<td>研究类型</td>
+<td>人工细胞、化学反应网络、湿实验</td>
+</tr>
+<tr>
+<td>预印本</td>
+<td>ChemRxiv，2024 年 4 月 8 日</td>
+</tr>
+<tr>
+<td>预印本 DOI</td>
+<td><a>10.26434/chemrxiv-2024-x7rkm</a></td>
+</tr>
+</tbody></table>
+</div>
+<p>本次主要解读用户所指定标题对应的2024年预印本。（文件：34 - Fra25 - ChemRxiv预印本 - Abiotic lipid metabolism and membrane plasticity.pdf）</p>
+<h5>一句话读懂论文</h5>
+<p>研究人员构建了一种能够在外部化学物质驱动下不断合成和分解磷脂的反应网络，使人工细胞膜具备了持续维持、成分选择、形态转换和膜脂交换等类似生命系统的特征。</p>
+<p>论文的关键不是制造出一个能够长期存在的膜，而是：</p>
+<p><strong>让一个内部物质不断分解的膜，能够通过化学反应持续获得新的膜材料。</strong></p>
+<p>这是静态自组装与动态维持之间的重要区别。</p>
+<p>该研究后来正式发表于 <em>Nature Chemistry</em>，2025 年 5 月 22 日上线，正式版题目为 <em>Abiotic lipid metabolism enables membrane plasticity in artificial cells</em>，卷17，799–807页。（<a>Nature</a>、<a>PubMed</a>）</p>
+<p><a>正式发表版本</a></p>
+<hr/>
+<h4>02 前置知识：阅读论文前必须理解的六个概念</h4>
+<h5>2.1 磷脂是什么？</h5>
+<p><p>［第三方图片不随公开版分发；原样稿图示来源：The Neuronal Membrane – On Becoming a Neuroscientist。］</p></p>
+<p>磷脂（Phospholipid）是一类具有两种不同性质的分子。</p>
+<ul>
+<li><strong>亲水头部</strong>：容易与水接触。</li>
+<li><strong>疏水尾部</strong>：倾向于避免与水接触，通常由两条较长的碳氢链构成。</li>
+</ul>
+<p>同时具有亲水部分和疏水部分的分子，称为两亲性分子（Amphiphilic molecule）。</p>
+<p>论文研究的主要对象，就是具有不同尾部结构、能够发生化学分解和重新合成的人工磷脂。</p>
+<h5>2.2 为什么磷脂能够自动形成细胞膜？</h5>
+<div><div><div><div><svg viewbox="0 0 350 240" width="100%" xmlns="http://www.w3.org/2000/svg"><defs><g id="lip"><circle cx="0" cy="0" fill="#4297c6" r="5.8" stroke="#23648d" stroke-width="0.7"></circle><path d="M-2 5 Q-8 13 -3 20 T-4 33 M2 5 Q8 13 3 20 T4 33" fill="none" stroke="#b69465" stroke-linecap="round" stroke-width="2.3"></path></g></defs><rect fill="#e2f2fa" height="190" rx="9" width="334" x="8" y="22"></rect><rect fill="#f8eedc" height="50" width="334" x="8" y="91"></rect><g transform="translate(22,83)"><use href="#lip"></use></g><g transform="translate(22,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(41,83)"><use href="#lip"></use></g><g transform="translate(41,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(60,83)"><use href="#lip"></use></g><g transform="translate(60,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(79,83)"><use href="#lip"></use></g><g transform="translate(79,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(98,83)"><use href="#lip"></use></g><g transform="translate(98,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(117,83)"><use href="#lip"></use></g><g transform="translate(117,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(136,83)"><use href="#lip"></use></g><g transform="translate(136,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(155,83)"><use href="#lip"></use></g><g transform="translate(155,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(174,83)"><use href="#lip"></use></g><g transform="translate(174,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(193,83)"><use href="#lip"></use></g><g transform="translate(193,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(212,83)"><use href="#lip"></use></g><g transform="translate(212,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(231,83)"><use href="#lip"></use></g><g transform="translate(231,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(250,83)"><use href="#lip"></use></g><g transform="translate(250,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(269,83)"><use href="#lip"></use></g><g transform="translate(269,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(288,83)"><use href="#lip"></use></g><g transform="translate(288,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(307,83)"><use href="#lip"></use></g><g transform="translate(307,149) rotate(180)"><use href="#lip"></use></g><g transform="translate(326,83)"><use href="#lip"></use></g><g transform="translate(326,149) rotate(180)"><use href="#lip"></use></g><g fill="#235572" font-size="12" text-anchor="middle"><text x="175" y="48">细胞外部水环境</text><text x="175" y="186">细胞内部水环境</text></g><path d="M320 57 L304 77" fill="none" stroke="#375770"></path><text fill="#235572" font-size="10" text-anchor="end" x="305" y="53">亲水头部</text><rect fill="#fff8eb" height="22" opacity="0.96" rx="4" width="128" x="111" y="105"></rect><text fill="#84643c" font-size="11" text-anchor="middle" x="175" y="120">疏水尾部聚集区域</text><text fill="currentColor" font-size="11" text-anchor="middle" x="175" y="230">磷脂双分子层横截面</text></svg><p>教学示意图：磷脂双分子层。分子数量与尺寸不代表实际实验数据。</p></div></div></div></div>
+<p>当大量磷脂进入水中时，亲水头部倾向于朝向水，疏水尾部倾向于聚集在一起。</p>
+<p>最终形成两层相对排列的分子结构，即磷脂双分子层（Lipid bilayer）。</p>
+<p>这个过程不需要细胞发出指令，也不需要遗传信息指导。分子之间的物理相互作用就可以促使这种结构产生。</p>
+<p>这种现象称为<strong>自组装（Self-assembly）</strong>。</p>
+<h5>2.3 什么是囊泡？</h5>
+<p><p>［第三方图片不随公开版分发；原样稿图示来源：BioRender App。］</p></p>
+<p>平面的磷脂双分子层具有暴露的边缘。在适当条件下，膜可以弯曲并闭合，形成内部包裹水溶液的球形结构。</p>
+<p>这种结构称为囊泡（Vesicle）。</p>
+<p>囊泡已经具备细胞最基本的结构特征：能够将内部环境与外部环境分隔开。</p>
+<p>但普通囊泡并不等于生命，因为它未必具有代谢、遗传、繁殖或主动维持自身结构的能力。</p>
+<h5>2.4 什么是代谢？</h5>
+<p>代谢（Metabolism）指系统内部发生的一系列化学反应，主要包括两个方向。</p>
+<div><div><div><div><svg viewbox="0 0 350 190" width="100%" xmlns="http://www.w3.org/2000/svg"><defs><marker id="metarr" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3"><path d="M0 0 L6 3 L0 6Z" fill="#718096"></path></marker></defs><circle cx="48" cy="73" fill="#4297c6" r="11"></circle><path d="M48 84 Q36 99 48 116" fill="none" stroke="#927144" stroke-width="5"></path><path d="M92 75 Q79 90 92 116" fill="none" stroke="#d36d60" stroke-width="5"></path><text fill="currentColor" font-size="11" text-anchor="middle" x="71" y="139">两种原料</text><circle cx="290" cy="73" fill="#4297c6" r="11"></circle><path d="M286 84 Q274 99 286 116" fill="none" stroke="#927144" stroke-width="5"></path><path d="M294 84 Q306 99 294 116" fill="none" stroke="#d36d60" stroke-width="5"></path><text fill="currentColor" font-size="11" text-anchor="middle" x="290" y="139">双尾磷脂</text><path d="M109 65 Q175 15 263 65" fill="none" marker-end="url(#metarr)" stroke="#718096" stroke-width="1.7"></path><path d="M263 120 Q175 172 110 120" fill="none" marker-end="url(#metarr)" stroke="#718096" stroke-width="1.7"></path><text fill="#29855c" font-size="12" text-anchor="middle" x="181" y="24">合成代谢</text><text fill="currentColor" font-size="10" text-anchor="middle" x="181" y="42">消耗化学驱动剂</text><text fill="#b47735" font-size="12" text-anchor="middle" x="181" y="179">分解代谢（水解）</text></svg><p>教学示意图：本文使用的简化磷脂代谢循环。</p></div></div></div></div>
+<p>合成代谢（Anabolism）是将较简单的分子合成为较复杂的分子。</p>
+<p>分解代谢（Catabolism）是将复杂分子分解成较简单的分子。</p>
+<p>这篇论文设计了一种可以反复发生合成和分解的人工磷脂。</p>
+<h5>2.5 什么是水解？</h5>
+<p>水解（Hydrolysis）是水参与化学反应，使分子中的某些化学键断裂的过程。</p>
+<p>本文特意在人工磷脂中设计了一种容易发生水解的 NHS 酯连接键。</p>
+<div><div><div><div><svg viewbox="0 0 350 154" width="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="55" cy="44" fill="#4297c6" r="13"></circle><path d="M50 57 Q40 75 50 99 T50 126" fill="none" stroke="#ad8759" stroke-width="6"></path><path d="M61 57 L61 72" stroke="#ad8759" stroke-width="5"></path><rect fill="#e3ad43" height="9" rx="2" width="15" x="54" y="72"></rect><path d="M61 81 Q75 95 65 108 T66 126" fill="none" stroke="#d46b65" stroke-width="6"></path><path d="M73 77 L102 77" stroke="#b58528"></path><text fill="#b58528" font-size="10" x="105" y="81">易水解键</text><path d="M155 95 L209 95 M201 89 L209 95 L201 101" fill="none" stroke="currentColor" stroke-width="1.5"></path><text fill="currentColor" font-size="12" text-anchor="middle" x="182" y="82">H₂O</text><circle cx="252" cy="44" fill="#4297c6" r="13"></circle><path d="M252 57 Q242 75 252 99 T252 126" fill="none" stroke="#ad8759" stroke-width="6"></path><path d="M300 76 Q286 91 300 109 T300 126" fill="none" stroke="#d46b65" stroke-width="6"></path><text fill="currentColor" font-size="11" text-anchor="middle" x="62" y="148">完整磷脂</text><text fill="currentColor" font-size="11" text-anchor="middle" x="275" y="148">重新分成原料</text></svg><p>教学示意图：水解使人工磷脂的第二条尾链脱离。并非精确化学结构式。</p></div></div></div></div>
+<p>因此，即使研究人员已经制造出完整的膜，膜材料仍会随着时间逐渐分解。</p>
+<p>这不是设计缺陷，而是研究人员故意赋予膜的特性。只有存在分解过程，才能研究膜如何通过持续合成维持自身。</p>
+<h5>2.6 什么是非平衡状态？</h5>
+<p>如果一个结构内部不断发生物质分解，但同时不断获得新物质，使其整体状态得到维持，那么该系统可能处于动态的非平衡状态。</p>
+<p>例如，假设膜每小时分解10个磷脂分子，同时合成10个磷脂分子。</p>
+<div><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>膜中磷脂数量</th>
+<th>累计合成量</th>
+<th>累计分解量</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>初始</td>
+<td>100</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1小时</td>
+<td>100</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>2小时</td>
+<td>100</td>
+<td>20</td>
+<td>20</td>
+</tr>
+<tr>
+<td>5小时</td>
+<td>100</td>
+<td>50</td>
+<td>50</td>
+</tr>
+</tbody></table>
+</div>
+<p>以上为教学假设数据。</p>
+<p>从外部观察，膜的总量没有变化，但构成膜的分子始终在更新。</p>
+<p><strong>结构稳定不等于构成结构的物质保持不变。</strong></p>
+<p>理解这一点，就能理解本篇论文的核心科学思想。</p>
+<hr/>
+<h4>03 研究背景：作者究竟想解决什么问题？</h4>
+<p>传统人工细胞研究已经能够制造大量人工囊泡。</p>
+<p>但是这些囊泡通常缺乏天然细胞膜所具有的持续代谢能力。</p>
+<div><table>
+<thead>
+<tr>
+<th>特性</th>
+<th>普通人工囊泡</th>
+<th>天然细胞膜</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>自组装形成</td>
+<td>可以</td>
+<td>可以</td>
+</tr>
+<tr>
+<td>分隔内外环境</td>
+<td>可以</td>
+<td>可以</td>
+</tr>
+<tr>
+<td>持续更新膜脂</td>
+<td>通常缺乏</td>
+<td>可以</td>
+</tr>
+<tr>
+<td>通过代谢维持结构</td>
+<td>通常缺乏</td>
+<td>可以</td>
+</tr>
+<tr>
+<td>调整膜的组成</td>
+<td>受限</td>
+<td>可以</td>
+</tr>
+<tr>
+<td>调控膜的形态</td>
+<td>受限</td>
+<td>可以</td>
+</tr>
+<tr>
+<td>能量利用</td>
+<td>通常缺乏</td>
+<td>具有代谢系统</td>
+</tr>
+</tbody></table>
+</div>
+<p>作者提出的问题是：</p>
+<p><strong>不使用天然细胞复杂的酶系统，能否仅依靠简单化学反应，使人工细胞膜具备类似的动态特性？</strong></p>
+<p>全文围绕四个递进的科学问题展开。</p>
+<div><div><div><div><div><div><span></span></div><div><p><strong>Figure 1：建立代谢机制</strong></p><p>制造能够合成、分解和重新合成的磷脂。</p></div></div><span></span><div><div><span></span></div><div><p><strong>Figure 2：维持膜结构</strong></p><p>验证外部化学驱动能否防止膜失去封装能力。</p></div></div><span></span><div><div><span></span></div><div><p><strong>Figure 3：膜脂自选择</strong></p><p>验证反复代谢能否改变膜的分子组成。</p></div></div><span></span><div><div><span></span></div><div><p><strong>Figure 4：膜形态变化与融合</strong></p><p>验证代谢能否控制膜的相变与膜脂交换。</p></div></div></div></div></div></div>
+<hr/>
+<h4>04 Figure 1：如何建立人工磷脂代谢系统？</h4>
+<p><p>［第三方图片不随公开版分发；原样稿图示来源：Abiotic lipid metabolism enables membrane plasticity in artificial cells Nature Chemistry。］</p></p>
+<p>原图检索：预印本 Figure 1，PDF 第10页，印刷第9页。准确子图内容以原文为准。</p>
+<h5>4.1 Figure 1A：天然细胞如何制造磷脂？</h5>
+<p>天然细胞首先需要活化脂肪酸，然后将其连接到单尾磷脂上，最终形成双尾磷脂。</p>
+<p>原图中的缩写如下：</p>
+<div><table>
+<thead>
+<tr>
+<th>缩写</th>
+<th>含义</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>FA</td>
+<td>脂肪酸</td>
+<td>合成磷脂的原料</td>
+</tr>
+<tr>
+<td>AFA</td>
+<td>活化脂肪酸</td>
+<td>更容易参与反应的脂肪酸</td>
+</tr>
+<tr>
+<td>LP</td>
+<td>溶血磷脂</td>
+<td>单尾磷脂原料</td>
+</tr>
+<tr>
+<td>PL</td>
+<td>磷脂</td>
+<td>构成膜的双尾分子</td>
+</tr>
+<tr>
+<td>ATP</td>
+<td>三磷酸腺苷</td>
+<td>提供化学反应所需的能量</td>
+</tr>
+<tr>
+<td>CoA</td>
+<td>辅酶A</td>
+<td>参与脂肪酸活化</td>
+</tr>
+<tr>
+<td>ACL</td>
+<td>一类脂肪酸活化酶</td>
+<td>促进脂肪酸活化</td>
+</tr>
+<tr>
+<td>LPAAT</td>
+<td>酰基转移酶</td>
+<td>将脂肪酸链连接到原料上</td>
+</tr>
+<tr>
+<td>PLA2</td>
+<td>磷脂酶A2</td>
+<td>分解磷脂</td>
+</tr>
+</tbody></table>
+</div>
+<p>这些酶都是天然生命系统中的复杂分子机器。</p>
+<p>作者的思路不是逐一制造这些酶，而是使用更简单的化学反应实现相似的功能。</p>
+<h5>4.2 Figure 1B、1C：人工系统如何代替天然代谢？</h5>
+<div><div><div><div><svg viewbox="0 0 350 315" width="100%" xmlns="http://www.w3.org/2000/svg"><defs><marker id="f1a" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3"><path d="M0 0 L6 3 L0 6Z" fill="#718096"></path></marker></defs><text fill="currentColor" font-size="13" font-weight="600" text-anchor="middle" x="175" y="20">人工磷脂合成与分解</text><circle cx="65" cy="56" fill="#4297c6" r="10"></circle><path d="M65 66 Q52 85 65 104" fill="none" stroke="#8d76bd" stroke-width="5"></path><path d="M139 57 Q127 79 139 104" fill="none" stroke="#d36d60" stroke-width="5"></path><text fill="currentColor" font-size="11" text-anchor="middle" x="65" y="124">原料 1a</text><text fill="currentColor" font-size="11" text-anchor="middle" x="139" y="124">油酸 2</text><text fill="currentColor" font-size="14" text-anchor="middle" x="102" y="83">+</text><path d="M171 80 L253 80" marker-end="url(#f1a)" stroke="#718096" stroke-width="2"></path><text fill="#b2802e" font-size="12" text-anchor="middle" x="211" y="61">HATU</text><text fill="currentColor" font-size="10" text-anchor="middle" x="211" y="103">化学活化</text><circle cx="294" cy="56" fill="#4297c6" r="10"></circle><path d="M290 66 Q277 85 290 104" fill="none" stroke="#8d76bd" stroke-width="5"></path><path d="M298 66 L298 77" stroke="#8d76bd" stroke-width="4"></path><rect fill="#e6b344" height="7" width="8" x="294" y="77"></rect><path d="M298 84 Q312 93 298 110" fill="none" stroke="#d36d60" stroke-width="5"></path><text fill="currentColor" font-size="11" text-anchor="middle" x="294" y="124">磷脂 3a</text><path d="M294 134 L294 174" marker-end="url(#f1a)" stroke="#718096"></path><text fill="currentColor" font-size="11" text-anchor="end" x="270" y="157">自组装</text><circle cx="276" cy="233" fill="#dcedf6" r="45" stroke="#4297c6" stroke-width="7"></circle><circle cx="276" cy="233" fill="none" r="35" stroke="#aa8dbd" stroke-width="3"></circle><circle cx="321" cy="233" fill="#236a99" r="3"></circle><circle cx="319.46666218300805" cy="244.64685702961344" fill="#236a99" r="3"></circle><circle cx="314.97114317029974" cy="255.5" fill="#236a99" r="3"></circle><circle cx="307.81980515339467" cy="264.8198051533946" fill="#236a99" r="3"></circle><circle cx="298.5" cy="271.97114317029974" fill="#236a99" r="3"></circle><circle cx="287.64685702961344" cy="276.46666218300805" fill="#236a99" r="3"></circle><circle cx="276" cy="278" fill="#236a99" r="3"></circle><circle cx="264.35314297038656" cy="276.46666218300805" fill="#236a99" r="3"></circle><circle cx="253.5" cy="271.97114317029974" fill="#236a99" r="3"></circle><circle cx="244.18019484660536" cy="264.81980515339467" fill="#236a99" r="3"></circle><circle cx="237.02885682970026" cy="255.5" fill="#236a99" r="3"></circle><circle cx="232.53333781699195" cy="244.64685702961344" fill="#236a99" r="3"></circle><circle cx="231" cy="233" fill="#236a99" r="3"></circle><circle cx="232.53333781699192" cy="221.35314297038656" fill="#236a99" r="3"></circle><circle cx="237.02885682970026" cy="210.5" fill="#236a99" r="3"></circle><circle cx="244.18019484660533" cy="201.1801948466054" fill="#236a99" r="3"></circle><circle cx="253.49999999999997" cy="194.02885682970026" fill="#236a99" r="3"></circle><circle cx="264.35314297038656" cy="189.53333781699192" fill="#236a99" r="3"></circle><circle cx="276" cy="188" fill="#236a99" r="3"></circle><circle cx="287.6468570296134" cy="189.53333781699192" fill="#236a99" r="3"></circle><circle cx="298.5" cy="194.02885682970026" fill="#236a99" r="3"></circle><circle cx="307.8198051533946" cy="201.18019484660536" fill="#236a99" r="3"></circle><circle cx="314.97114317029974" cy="210.49999999999997" fill="#236a99" r="3"></circle><circle cx="319.46666218300805" cy="221.35314297038653" fill="#236a99" r="3"></circle><text fill="#235572" font-size="11" text-anchor="middle" x="276" y="237">水溶液</text><text fill="currentColor" font-size="11" text-anchor="middle" x="276" y="298">形成膜囊泡</text><path d="M224 233 C65 249 28 213 55 139" fill="none" marker-end="url(#f1a)" stroke="#718096" stroke-width="2"></path><text fill="currentColor" font-size="12" text-anchor="middle" x="113" y="212">水解</text><text fill="currentColor" font-size="10" text-anchor="middle" x="113" y="227">返回原料</text></svg><p>教学示意图：根据 Figure 1B–C 重构。黄色短线代表易水解连接键，并非完整分子结构。</p></div></div></div></div>
+<p>作者设计了三种关键物质：</p>
+<p><strong>1a：人工溶血磷脂。</strong> 它已经具有亲水头部与一条疏水尾链，并包含能够参与连接反应的化学结构。</p>
+<p><strong>2：油酸。</strong> 一种脂肪酸，可以提供磷脂的第二条疏水尾链。</p>
+<p><strong>HATU：化学偶联剂。</strong> 用于驱动两种原料发生连接反应。反应生成双尾磷脂3a，后者可以形成膜。</p>
+<p>随后，磷脂3a在水中缓慢分解，重新释放原料1a和油酸2。</p>
+<p>再次提供HATU，就可以重新生成3a。</p>
+<h5>4.3 Figure 1D、1E：这种人工磷脂真的能形成膜吗？</h5>
+<p>Figure 1D采用能够标记膜的红色荧光染料，观察到红色圆环。</p>
+<p>红色圆环说明荧光标记的磷脂集中在囊泡边界，而不是均匀分布于整个区域。</p>
+<p>Figure 1E使用亲水性绿色荧光染料HPTS，观察到内部呈绿色的圆形囊泡。</p>
+<p>两幅图回答了不同的问题。</p>
+<div><div><div><div><div><div><svg viewbox="0 0 150 150" width="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="75" cy="72" fill="none" opacity=".35" r="47" stroke="#e34c4c" stroke-width="6"></circle><circle cx="75" cy="72" fill="none" r="47" stroke="#ee3939" stroke-width="2.5"></circle></svg></div><p><strong>膜荧光染色</strong></p><p>对应 Fig. 1D：观察膜的位置。</p></div><div><div><svg viewbox="0 0 150 150" width="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="84" cy="73" fill="#46c94b" opacity=".8" r="48"></circle><circle cx="24" cy="94" fill="#5adb48" r="13"></circle></svg></div><p><strong>内部水溶液染色</strong></p><p>对应 Fig. 1E：观察封装能力。</p></div></div></div></div></div>
+<p>以上为显微图判读教学示意，不是原始实验显微照片。原图比例尺均为10 μm。</p>
+<p><strong>Figure 1的结论：</strong> 作者制造的人工磷脂不仅能够发生可逆的化学合成与分解，而且确实能够形成具有物质封装能力的囊泡。（文件：34 - Fra25 - ChemRxiv预印本 - Abiotic lipid metabolism and membrane plasticity.pdf）</p>
+<hr/>
+<h4>05 Figure 2：不断分解的膜如何持续存在？</h4>
+<p>这是全文最核心的实验。</p>
+<p><p>［第三方图片不随公开版分发；原样稿图示来源：On the origins of life: Metabolic activity successfully incorporated into synthetic cell membranes。］</p></p>
+<p>原图检索：Figure 2，PDF 第11页，印刷第10页。</p>
+<h5>5.1 Figure 2A：证明磷脂真的发生了分解和再合成</h5>
+<p>作者使用高效液相色谱（HPLC）结合蒸发光散射检测（ELSD）分析溶液中的化学物质。</p>
+<p>简单理解，HPLC能够将混合物中的不同分子分离出来。不同分子通过检测器的时间不同，因此会在图中不同位置出现峰值。</p>
+<div><div><div><div><svg viewbox="0 0 350 280" width="100%" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0,0)"><path d="M42 88 L330 88" opacity=".22" stroke="currentColor"></path><path d="M42 87 L270 87 Q280 87 284 79 Q290 7 296 79 Q300 87 330 87" fill="none" stroke="#c74b48" stroke-width="2.2"></path><text fill="#c74b48" font-size="11" text-anchor="middle" x="290" y="36">3a</text><text fill="currentColor" font-size="11" x="43" y="19">初始：完整磷脂</text></g><g transform="translate(0,77)"><path d="M42 88 L330 88" opacity=".22" stroke="currentColor"></path><path d="M42 87 L84 87 Q92 87 96 76 Q101 21 106 76 Q111 87 119 87 L147 87 Q153 87 158 76 Q164 32 169 76 Q175 87 185 87 L330 87" fill="none" stroke="#c74b48" stroke-width="2.2"></path><text fill="#c74b48" font-size="11" text-anchor="middle" x="100" y="43">1a</text><text fill="#c74b48" font-size="11" text-anchor="middle" x="164" y="51">2</text><text fill="currentColor" font-size="11" x="43" y="19">24小时水解后</text></g><g transform="translate(0,154)"><path d="M42 88 L330 88" opacity=".22" stroke="currentColor"></path><path d="M42 87 L270 87 Q280 87 284 79 Q290 7 296 79 Q300 87 330 87" fill="none" stroke="#c74b48" stroke-width="2.2"></path><text fill="#c74b48" font-size="11" text-anchor="middle" x="290" y="36">3a</text><text fill="currentColor" font-size="11" x="43" y="19">加入HATU 15分钟后</text></g><text fill="currentColor" font-size="11" text-anchor="middle" x="186" y="270">色谱保留时间 →</text></svg><p>根据 Figure 2A 绘制的定性判读示意图。峰高和峰形不代表原始测量数据。</p></div></div></div></div>
+<p>实验依次观察三个状态：</p>
+<p>第一阶段，溶液主要含有磷脂3a。</p>
+<p>第二阶段，在37°C下放置24小时，3a基本分解，原料1a和油酸2重新出现。</p>
+<p>第三阶段，加入HATU，仅15分钟后便观察到3a重新生成。</p>
+<p>这个实验直接证明了合成与分解循环能够实现。</p>
+<h5>5.2 Figure 2B：确认膜具有双分子层结构</h5>
+<p>作者使用冷冻电子显微镜（CryoEM）观察原位合成磷脂形成的囊泡。</p>
+<p></p>
+<p>冷冻电子显微镜具有远高于普通光学显微镜的分辨率，可以观察纳米尺度的膜结构。</p>
+<p>原图中可见囊泡的双层边界，比例尺为50 nm。</p>
+<p>因此，作者不仅观察到了圆形颗粒，还提供了颗粒由磷脂双分子层构成的结构证据。</p>
+<h5>5.3 Figure 2C：能不能持续进行多个代谢循环？</h5>
+<p>作者反复执行以下操作：</p>
+<p>合成3a → 放置24小时使其水解 → 再次加入HATU → 再次合成。</p>
+<div><div><div><div><div>磷脂3a的反复生成与衰减</div><svg viewbox="0 0 350 235" width="100%" xmlns="http://www.w3.org/2000/svg"><line opacity=".12" stroke="currentColor" x1="40" x2="327" y1="192" y2="192"></line><text fill="currentColor" font-size="10" text-anchor="end" x="32" y="196">0</text><line opacity=".12" stroke="currentColor" x1="40" x2="327" y1="152.5" y2="152.5"></line><text fill="currentColor" font-size="10" text-anchor="end" x="32" y="156.5">25</text><line opacity=".12" stroke="currentColor" x1="40" x2="327" y1="113" y2="113"></line><text fill="currentColor" font-size="10" text-anchor="end" x="32" y="117">50</text><line opacity=".12" stroke="currentColor" x1="40" x2="327" y1="73.5" y2="73.5"></line><text fill="currentColor" font-size="10" text-anchor="end" x="32" y="77.5">75</text><line opacity=".12" stroke="currentColor" x1="40" x2="327" y1="34" y2="34"></line><text fill="currentColor" font-size="10" text-anchor="end" x="32" y="38">100</text><path d="M40 27 L40 192 L327 192" fill="none" opacity=".65" stroke="currentColor"></path><path d="M40 34 L131 171 L134 66 L225 173 L228 96 L319 177 L322 105" fill="none" stroke="#468ab4" stroke-width="2.5"></path><circle cx="40" cy="34" fill="#468ab4" r="3.5"></circle><circle cx="131" cy="171" fill="#468ab4" r="3.5"></circle><circle cx="134" cy="66" fill="#468ab4" r="3.5"></circle><circle cx="225" cy="173" fill="#468ab4" r="3.5"></circle><circle cx="228" cy="96" fill="#468ab4" r="3.5"></circle><circle cx="319" cy="177" fill="#468ab4" r="3.5"></circle><circle cx="322" cy="105" fill="#468ab4" r="3.5"></circle><path d="M134 185 L134 151 M130 157 L134 151 L138 157" fill="none" stroke="#c79b3b" stroke-width="1.5"></path><path d="M228 185 L228 151 M224 157 L228 151 L232 157" fill="none" stroke="#c79b3b" stroke-width="1.5"></path><path d="M322 185 L322 151 M318 157 L322 151 L326 157" fill="none" stroke="#c79b3b" stroke-width="1.5"></path><text fill="currentColor" font-size="10" text-anchor="middle" x="40" y="207">0</text><text fill="currentColor" font-size="10" text-anchor="middle" x="134" y="207">24</text><text fill="currentColor" font-size="10" text-anchor="middle" x="228" y="207">48</text><text fill="currentColor" font-size="10" text-anchor="middle" x="322" y="207">72</text><text fill="currentColor" font-size="11" text-anchor="middle" x="182" y="229">时间（h）</text><text fill="currentColor" font-size="10" text-anchor="middle" transform="translate(11 115) rotate(-90)">相对于初始的3a含量（%）</text></svg><div><div></div><p>磷脂含量变化</p><div></div><p>补充HATU</p></div><p>根据 Figure 2C 近似重绘的教学图，不含原始误差棒，不应用于定量复现。原实验 n=3。</p></div></div></div></div>
+<p>图中呈现明显的锯齿形变化。</p>
+<p>每次下降，代表磷脂不断水解；每次突然上升，代表补充HATU后重新合成。</p>
+<p>但需要注意：<strong>每一次重新合成的最高值都在下降。</strong></p>
+<p>这是因为除了能够重新利用的正常水解产物以外，还会形成不易通过当前反应循环重新利用的副产物 Lyso C18:1 PC。</p>
+<p>所以该化学网络并不是完美循环，也无法据此认为它能够无限期维持。</p>
+<h5>5.4 Figure 2D：最关键的膜维持实验</h5>
+<p>作者将同一批内部封装Cy5荧光染料的囊泡分成两组。</p>
+<div><div><div><div><svg viewbox="0 0 350 284" width="100%" xmlns="http://www.w3.org/2000/svg"><defs><radialgradient id="leak"><stop offset="0" stop-color="#60d7e2" stop-opacity=".8"></stop><stop offset="1" stop-color="#60d7e2" stop-opacity=".16"></stop></radialgradient><marker id="f2arr" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3"><path d="M0 0 L6 3 L0 6Z" fill="#788796"></path></marker></defs><rect fill="#09232a" height="83" rx="6" width="114" x="118" y="7"></rect><circle cx="145" cy="34" fill="#43d3df" opacity=".7" r="13" stroke="#84e9ee" stroke-width="1"></circle><circle cx="196" cy="32" fill="#43d3df" opacity=".7" r="9" stroke="#84e9ee" stroke-width="1"></circle><circle cx="176" cy="65" fill="#43d3df" opacity=".7" r="18" stroke="#84e9ee" stroke-width="1"></circle><text fill="currentColor" font-size="11" text-anchor="middle" x="175" y="107">同一批囊泡</text><path d="M150 113 L83 147 M200 113 L267 147" fill="none" marker-end="url(#f2arr)" stroke="#788796"></path><text fill="currentColor" font-size="11" text-anchor="middle" x="61" y="132">不加HATU</text><text fill="currentColor" font-size="11" text-anchor="middle" x="284" y="132">加入HATU</text><rect fill="#09232a" height="87" rx="6" width="147" x="14" y="151"></rect><rect fill="url(#leak)" height="87" rx="6" width="147" x="14" y="151"></rect><rect fill="#09232a" height="87" rx="6" width="147" x="189" y="151"></rect><circle cx="215" cy="186" fill="#43d3df" opacity=".75" r="14" stroke="#84e9ee" stroke-width="1"></circle><circle cx="275" cy="177" fill="#43d3df" opacity=".75" r="11" stroke="#84e9ee" stroke-width="1"></circle><circle cx="277" cy="212" fill="#43d3df" opacity=".75" r="18" stroke="#84e9ee" stroke-width="1"></circle><circle cx="313" cy="197" fill="#43d3df" opacity=".75" r="8" stroke="#84e9ee" stroke-width="1"></circle><text fill="currentColor" font-size="11" text-anchor="middle" x="87" y="256">染料扩散到外部</text><text fill="currentColor" font-size="11" text-anchor="middle" x="262" y="256">染料仍被封装</text><text fill="currentColor" font-size="11" text-anchor="middle" x="175" y="280">两组均在37°C下培养24小时</text></svg><p>依据 Figure 2D 绘制的显微图判读示意，非原始显微照片。</p></div></div></div></div>
+<div><table>
+<thead>
+<tr>
+<th>实验条件</th>
+<th>对照组</th>
+<th>实验组</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>初始囊泡</td>
+<td>相同批次</td>
+<td>相同批次</td>
+</tr>
+<tr>
+<td>温度</td>
+<td>37°C</td>
+<td>37°C</td>
+</tr>
+<tr>
+<td>时间</td>
+<td>24小时</td>
+<td>24小时</td>
+</tr>
+<tr>
+<td>HATU</td>
+<td>不添加</td>
+<td>添加1当量</td>
+</tr>
+<tr>
+<td>实验结果</td>
+<td>染料释放</td>
+<td>染料仍被封装</td>
+</tr>
+</tbody></table>
+</div>
+<p>作者认为，HATU促进了水解产物的重新连接，使膜的合成能够抵消一部分膜的分解。</p>
+<p>这是一个很有说服力的因果对照，因为两组的主要实验区别是是否获得了化学驱动剂。</p>
+<p><strong>它证明了化学反应网络有助于维持膜的结构完整性和封装功能。</strong></p>
+<p>但尚不能证明所有原始囊泡都保持了各自的身份，也没有直接观察到每一个受损部位的局部修复过程。</p>
+<h5>5.5 一个值得注意的额外发现</h5>
+<p>作者还发现，及时添加HATU不仅有利于维持膜，还能抑制某些无效副反应。</p>
+<p>即使提供相同总量的HATU，不同的添加时间也可能产生不同的副产物积累结果。</p>
+<p>这意味着，化学驱动的作用不仅取决于总量，还可能取决于供应策略。</p>
+<p>本节依据预印本PDF第4–5页，以及Figure 2和对应图注。（文件：34 - Fra25 - ChemRxiv预印本 - Abiotic lipid metabolism and membrane plasticity.pdf） 补充实验S10、S11的原始图未取得，相关结果仅依据正文。</p>
+<hr/>
+<h4>06 Figure 3：人工膜能否发生分子层面的选择？</h4>
+<p><p>［第三方图片不随公开版分发；原样稿图示来源：On the origins of life: Metabolic activity successfully incorporated into synthetic cell membranes。］</p></p>
+<p>原图检索：Figure 3，PDF 第12页，印刷第11页。</p>
+<h5>6.1 作者提出了什么假设？</h5>
+<p>如果同一个人工膜中包含两种不同的磷脂，而且其中一种更容易分解，那么经过多次代谢循环之后，较难分解的磷脂是否会逐渐占据更高的比例？</p>
+<p>作者设计了两种不同的人工磷脂。</p>
+<div><div><div><div><svg viewbox="0 0 350 180" width="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="88" cy="42" fill="#9270bb" r="13"></circle><path d="M83 55 Q70 73 83 88 T83 121 T83 151 M93 55 Q106 73 93 88 T93 121 T93 151" fill="none" stroke="#9270bb" stroke-width="4"></path><circle cx="260" cy="42" fill="#43a9a2" r="13"></circle><path d="M255 55 Q242 73 255 88 T255 114" fill="none" stroke="#43a9a2" stroke-width="4"></path><path d="M265 55 Q278 73 265 88 T265 121 T265 151" fill="none" stroke="#d37770" stroke-width="4"></path><text fill="currentColor" font-size="12" text-anchor="middle" x="88" y="20">3b：较长尾链</text><text fill="currentColor" font-size="12" text-anchor="middle" x="260" y="20">3c：较短尾链</text><text fill="currentColor" font-size="11" text-anchor="middle" x="88" y="174">水解相对较慢</text><text fill="currentColor" font-size="11" text-anchor="middle" x="260" y="174">水解相对较快</text></svg><p>教学示意图：两种磷脂的尾链长度存在差异，非精确分子结构。</p></div></div></div></div>
+<p>3b的疏水性较强，作者认为它更容易在组装体中受到保护，从而减缓水解。</p>
+<p>3c的尾链较短，水解速度较快。</p>
+<p>在pH 8.0、25°C条件下，经过48小时：</p>
+<div><div><div><div><div>48小时后剩余完整磷脂</div><div><p>3b</p><div><div></div></div><p><strong>约60%</strong></p></div><div><p>3c</p><div></div><p><strong>接近0%</strong></p></div><p>来自正文对Figure S13的描述；3c几乎完全水解，不表示精确测量值为零。</p></div></div></div></div>
+<h5>6.2 Figure 3A：为什么反复代谢能够产生选择？</h5>
+<p>作者让两种单尾原料竞争有限的油酸。</p>
+<div><div><div><div><svg viewbox="0 0 350 260" width="100%" xmlns="http://www.w3.org/2000/svg"><defs><g id="p3b"><circle cx="0" cy="0" fill="#9270bb" r="6"></circle><path d="M-2 6 Q-7 16 -2 27 M2 6 Q7 16 2 27" fill="none" stroke="#9270bb" stroke-width="2.2"></path></g><g id="p3c"><circle cx="0" cy="0" fill="#43a9a2" r="6"></circle><path d="M-2 6 Q-7 12 -2 20 M2 6 Q7 16 2 27" fill="none" stroke="#43a9a2" stroke-width="2.2"></path></g></defs><text fill="currentColor" font-size="12" text-anchor="middle" x="175" y="18">初始合成：两种磷脂数量接近</text><g transform="translate(38,36)"><use href="#p3b"></use></g><g transform="translate(63,36)"><use href="#p3b"></use></g><g transform="translate(88,36)"><use href="#p3b"></use></g><g transform="translate(113,36)"><use href="#p3b"></use></g><g transform="translate(138,36)"><use href="#p3b"></use></g><g transform="translate(163,36)"><use href="#p3b"></use></g><g transform="translate(188,36)"><use href="#p3c"></use></g><g transform="translate(213,36)"><use href="#p3c"></use></g><g transform="translate(238,36)"><use href="#p3c"></use></g><g transform="translate(263,36)"><use href="#p3c"></use></g><g transform="translate(288,36)"><use href="#p3c"></use></g><g transform="translate(313,36)"><use href="#p3c"></use></g><path d="M175 70 L175 91 M170 86 L175 91 L180 86" fill="none" stroke="currentColor"></path><text fill="currentColor" font-size="10" x="197" y="84">水解48小时</text><g opacity="1" transform="translate(38,109)"><use href="#p3b"></use></g><g opacity="1" transform="translate(63,109)"><use href="#p3b"></use></g><g opacity="1" transform="translate(88,109)"><use href="#p3b"></use></g><g opacity="1" transform="translate(113,109)"><use href="#p3b"></use></g><g opacity="0.14" transform="translate(138,109)"><use href="#p3b"></use></g><g opacity="0.14" transform="translate(163,109)"><use href="#p3b"></use></g><g opacity="1" transform="translate(188,109)"><use href="#p3c"></use></g><g opacity="0.14" transform="translate(213,109)"><use href="#p3c"></use></g><g opacity="0.14" transform="translate(238,109)"><use href="#p3c"></use></g><g opacity="0.14" transform="translate(263,109)"><use href="#p3c"></use></g><g opacity="0.14" transform="translate(288,109)"><use href="#p3c"></use></g><g opacity="0.14" transform="translate(313,109)"><use href="#p3c"></use></g><text fill="currentColor" font-size="11" text-anchor="middle" x="175" y="153">较多3b保留，较多3c分解</text><path d="M175 164 L175 185 M170 180 L175 185 L180 180" fill="none" stroke="currentColor"></path><text fill="currentColor" font-size="10" x="195" y="179">补充HATU并重复</text><g transform="translate(38,204)"><use href="#p3b"></use></g><g transform="translate(63,204)"><use href="#p3b"></use></g><g transform="translate(88,204)"><use href="#p3b"></use></g><g transform="translate(113,204)"><use href="#p3b"></use></g><g transform="translate(138,204)"><use href="#p3b"></use></g><g transform="translate(163,204)"><use href="#p3b"></use></g><g transform="translate(188,204)"><use href="#p3b"></use></g><g transform="translate(213,204)"><use href="#p3b"></use></g><g transform="translate(238,204)"><use href="#p3c"></use></g><g transform="translate(263,204)"><use href="#p3c"></use></g><g transform="translate(288,204)"><use href="#p3c"></use></g><g transform="translate(313,204)"><use href="#p3c"></use></g><text fill="currentColor" font-size="11" text-anchor="middle" x="175" y="252">多轮之后：3b相对富集</text></svg><p>根据Figure 3A绘制的机制示意。分子图标数量仅用于解释比例变化，不是逐分子实验计数。</p></div></div></div></div>
+<p>这个过程并不要求系统拥有意识，也不要求存在遗传信息。</p>
+<p>它只是因为不同物质具有不同的反应动力学特性。</p>
+<p>更稳定的组分保留下来，不稳定的组分更多地重新进入反应循环，经过多次循环后，系统的组成发生偏移。</p>
+<h5>6.3 Figure 3B：实验结果</h5>
+<div><div><div><div><div>3b与3c的浓度比逐渐增大</div><div><svg fill="#5d5d5d" font-size="12" viewbox="0 0 640 280" width="100%" xmlns="http://www.w3.org/2000/svg"><line stroke="rgba(13,13,13,.25)" x1="48" x2="628" y1="250.0" y2="250.0"></line><text text-anchor="end" x="42" y="254.0">0</text><line stroke="rgba(13,13,13,.08)" x1="48" x2="628" y1="195.0" y2="195.0"></line><text text-anchor="end" x="42" y="199.0">0.5</text><line stroke="rgba(13,13,13,.08)" x1="48" x2="628" y1="140.0" y2="140.0"></line><text text-anchor="end" x="42" y="144.0">1</text><line stroke="rgba(13,13,13,.08)" x1="48" x2="628" y1="85.0" y2="85.0"></line><text text-anchor="end" x="42" y="89.0">1.5</text><line stroke="rgba(13,13,13,.08)" x1="48" x2="628" y1="30.0" y2="30.0"></line><text text-anchor="end" x="42" y="34.0">2</text><text text-anchor="middle" x="106.0" y="270">0</text><text text-anchor="middle" x="222.0" y="270">48</text><text text-anchor="middle" x="338.0" y="270">96</text><text text-anchor="middle" x="454.0" y="270">144</text><text text-anchor="middle" x="570.0" y="270">192</text><polyline fill="none" points="106.0,142.2 222.0,112.5 338.0,89.4 454.0,61.9 570.0,53.1" stroke="#3a83f7" stroke-width="2"></polyline><circle cx="106.0" cy="142.2" fill="#3a83f7" r="3"></circle><circle cx="222.0" cy="112.5" fill="#3a83f7" r="3"></circle><circle cx="338.0" cy="89.4" fill="#3a83f7" r="3"></circle><circle cx="454.0" cy="61.9" fill="#3a83f7" r="3"></circle><circle cx="570.0" cy="53.1" fill="#3a83f7" r="3"></circle><rect fill="#3a83f7" height="10" rx="2" width="10" x="48" y="6"></rect><text fill="#0d0d0d" x="64" y="15">[3b]/[3c]</text></svg>图表数据<table><tbody><tr><th>time</th><th>[3b]/[3c]</th></tr><tr><td>0</td><td>0.98</td></tr><tr><td>48</td><td>1.25</td></tr><tr><td>96</td><td>1.46</td></tr><tr><td>144</td><td>1.71</td></tr><tr><td>192</td><td>1.79</td></tr></tbody></table></div><p>依据预印本Figure 3B目测近似读数。原图包含标准差误差棒，n=3；本图仅用于教学。</p></div></div></div></div>
+<div><div><div><div><div><div><p>初始磷脂比例</p><div>约1:1</div></div></div><div><div><p>四个循环后</p><div>接近2:1</div></div></div></div></div></div></div>
+<p>这一结果说明，代谢循环不仅可以维持膜，还可以改变膜的物质组成。（文件：34 - Fra25 - ChemRxiv预印本 - Abiotic lipid metabolism and membrane plasticity.pdf）</p>
+<h5>6.4 这是不是自然选择？</h5>
+<p>严格而言，不是完整意义上的达尔文自然选择。</p>
+<p>作者证明的是<strong>分子自选择（Molecular self-selection）</strong>，即不同分子由于稳定性和反应速率差异，产生选择性的富集。</p>
+<p>实验没有证明囊泡之间具有可遗传变异，没有建立繁殖谱系，也没有证明某种囊泡因适应能力更强而获得更高繁殖成功率。</p>
+<p>因此它与生命起源中的选择机制相关，但不能直接称为人工生命进化。</p>
+<hr/>
+<h4>07 Figure 4：通过代谢控制人工细胞的形态与融合</h4>
+<h5>7.1 首先理解两种膜结构</h5>
+<div><div><div><div><div><div><svg viewbox="0 0 160 160" width="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="80" cy="80" fill="#deedf6" r="57" stroke="#ba6c68" stroke-width="5"></circle><circle cx="80" cy="80" fill="none" r="49" stroke="#ba6c68" stroke-width="3"></circle><text fill="#286483" font-size="12" text-anchor="middle" x="80" y="84">水溶液</text></svg><p><strong>层状相囊泡</strong></p><p>膜主要位于外部边界，内部为封闭的水相。</p></div></div><div><div><svg viewbox="0 0 160 160" width="100%" xmlns="http://www.w3.org/2000/svg"><defs><clippath id="spongeclip"><circle cx="80" cy="80" r="57"></circle></clippath></defs><circle cx="80" cy="80" fill="#dbeaf4" r="57" stroke="#ba6c68" stroke-width="2"></circle><g clip-path="url(#spongeclip)" fill="none" stroke="#ba6c68" stroke-width="7"><path d="M20 37 C70 12 22 82 79 67 S121 30 148 63 M17 91 C48 112 58 52 92 91 S135 121 148 86 M20 136 C43 106 75 156 104 118 S122 53 143 39 M55 10 C80 34 56 48 60 77 S31 106 53 148 M111 8 C83 42 128 55 100 74 S83 125 108 150"></path></g></svg><p><strong>非层状海绵相</strong></p><p>内部具有复杂、弯曲的膜网络与水通道。</p></div></div></div></div></div></div>
+<p>教学示意图：海绵相为三维复杂结构，右图是简化二维截面。</p>
+<p>层状相（Lamellar phase）中的脂质膜通常以较规则的双分子层排列。</p>
+<p>海绵相（Sponge phase）则具有更复杂的三维膜网络，其内部不再是普通囊泡那样简单的单一水腔。</p>
+<p>这两种形态之间发生转换，称为相变（Phase transition）。</p>
+<h5>7.2 Figure 4A–C：如何实现可逆相变？</h5>
+<p><p>［第三方图片不随公开版分发；原样稿图示来源：Abiotic lipid metabolism enables membrane plasticity in artificial cells Nature Chemistry。］</p></p>
+<p>原图检索：Figure 4，PDF 第13页，印刷第12页；图注位于PDF第14页。</p>
+<p>这一组实验使用了不同于前面3a囊泡的混合脂质体系。</p>
+<div><table>
+<thead>
+<tr>
+<th>物质</th>
+<th>初始浓度</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>GOA</td>
+<td>5 mM</td>
+<td>构成组装体的脂质</td>
+</tr>
+<tr>
+<td>IGEPAL</td>
+<td>1.5 mM</td>
+<td>参与调节组装体结构</td>
+</tr>
+<tr>
+<td>单尾原料1d</td>
+<td>1.5 mM</td>
+<td>可参与磷脂合成</td>
+</tr>
+<tr>
+<td>油酸2</td>
+<td>1.5 mM</td>
+<td>提供另一条尾链</td>
+</tr>
+<tr>
+<td>HATU</td>
+<td>后续加入</td>
+<td>驱动3d形成</td>
+</tr>
+</tbody></table>
+</div>
+<p>初始状态下，混合物形成普通的层状相囊泡。</p>
+<p>加入HATU以后，单尾原料1d与油酸2连接，生成双尾磷脂3d。</p>
+<p>膜的成分因此发生改变，随后组装体发生相变。</p>
+<div><div><div><div><svg viewbox="0 0 350 240" width="100%" xmlns="http://www.w3.org/2000/svg"><g fill="#162327" stroke="#dc625b" stroke-width="3"><circle cx="50" cy="61" r="19"></circle><circle cx="94" cy="53" r="14"></circle><circle cx="76" cy="99" r="17"></circle></g><text fill="currentColor" font-size="11" text-anchor="middle" x="73" y="131">层状相囊泡</text><path d="M119 79 L224 79 M216 73 L224 79 L216 85" fill="none" stroke="#788796" stroke-width="2"></path><text fill="#b68432" font-size="12" text-anchor="middle" x="171" y="57">加入HATU</text><text fill="currentColor" font-size="11" text-anchor="middle" x="171" y="98">约15分钟</text><circle cx="276" cy="76" fill="#c14f4d" r="41"></circle><path d="M246 59 Q278 41 291 68 T303 101 M244 89 Q259 60 278 88 T295 107 M271 35 Q293 57 266 72 T273 116" fill="none" opacity=".6" stroke="#eb9b94" stroke-width="4"></path><text fill="currentColor" font-size="11" text-anchor="middle" x="276" y="131">海绵相液滴</text><path d="M276 145 C276 229 73 229 73 145 M67 153 L73 145 L79 153" fill="none" stroke="#788796" stroke-width="2"></path><text fill="currentColor" font-size="12" text-anchor="middle" x="175" y="181">37°C过夜水解</text><text fill="currentColor" font-size="11" text-anchor="middle" x="175" y="198">3d重新分解为原料</text><text fill="currentColor" font-size="11" text-anchor="middle" x="175" y="234">相变可逆，但不等于原囊泡身份保持</text></svg><p>依据Figure 4A–C绘制的教学示意图。</p></div></div></div></div>
+<p>实验观察到，加入HATU后约15分钟，原本的囊泡转变为海绵相液滴。</p>
+<p>经过37°C过夜水解，又重新形成层状相囊泡。</p>
+<p>这一结果建立了从化学反应到宏观形态变化的因果链：</p>
+<p>磷脂合成改变分子组成，分子组成改变组装体的物理性质，物理性质变化导致相变。</p>
+<h5>7.3 Figure 4D–F：如何证明不同人工细胞发生了膜脂交换？</h5>
+<p>作者准备两批人工囊泡。</p>
+<p>第一批膜脂使用绿色荧光标记AlexaFluor488，第二批膜脂使用青色荧光标记Cy5。</p>
+<p>如果两批囊泡始终保持独立，绿色膜脂与青色膜脂就不会明显混合。</p>
+<div><div><div><div><p>阶段一：加入HATU之前（Figure 4D）</p><div><svg viewbox="0 0 330 100" width="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="31" fill="none" r="17" stroke="#4cd45b" stroke-width="3"></circle><circle cx="113" cy="63" fill="none" r="23" stroke="#4cd45b" stroke-width="3"></circle><circle cx="180" cy="28" fill="none" r="16" stroke="#4cd45b" stroke-width="3"></circle><circle cx="68" cy="68" fill="none" r="14" stroke="#4cd7eb" stroke-width="3"></circle><circle cx="236" cy="61" fill="none" r="21" stroke="#4cd7eb" stroke-width="3"></circle><circle cx="294" cy="29" fill="none" r="14" stroke="#4cd7eb" stroke-width="3"></circle></svg></div><p>两种颜色的囊泡彼此独立，没有明显膜脂交换。</p><span></span><p>阶段二：加入HATU约30分钟后（Figure 4E）</p><div><svg viewbox="0 0 330 110" width="100%" xmlns="http://www.w3.org/2000/svg"><defs><pattern height="14" id="mixp" patternunits="userSpaceOnUse" width="14"><rect fill="#225c57" height="14" width="14"></rect><circle cx="3" cy="4" fill="#4cd45b" r="3"></circle><circle cx="10" cy="11" fill="#4cd7eb" r="3"></circle></pattern></defs><circle cx="92" cy="55" fill="url(#mixp)" r="44"></circle><circle cx="227" cy="54" fill="url(#mixp)" r="39"></circle></svg></div><p>囊泡转变为海绵相液滴，融合后包含两种膜脂标记。</p><span></span><p>阶段三：37°C过夜水解后（Figure 4F）</p><div><svg viewbox="0 0 330 100" width="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="35" cy="30" fill="none" r="17" stroke="#4cd45b" stroke-width="3.5"></circle><circle cx="35" cy="30" fill="none" r="17" stroke="#4cd7eb" stroke-dasharray="5 5" stroke-width="3.5"></circle><circle cx="90" cy="65" fill="none" r="20" stroke="#4cd45b" stroke-width="3.5"></circle><circle cx="90" cy="65" fill="none" r="20" stroke="#4cd7eb" stroke-dasharray="5 5" stroke-width="3.5"></circle><circle cx="142" cy="32" fill="none" r="18" stroke="#4cd45b" stroke-width="3.5"></circle><circle cx="142" cy="32" fill="none" r="18" stroke="#4cd7eb" stroke-dasharray="5 5" stroke-width="3.5"></circle><circle cx="199" cy="67" fill="none" r="23" stroke="#4cd45b" stroke-width="3.5"></circle><circle cx="199" cy="67" fill="none" r="23" stroke="#4cd7eb" stroke-dasharray="5 5" stroke-width="3.5"></circle><circle cx="251" cy="28" fill="none" r="16" stroke="#4cd45b" stroke-width="3.5"></circle><circle cx="251" cy="28" fill="none" r="16" stroke="#4cd7eb" stroke-dasharray="5 5" stroke-width="3.5"></circle><circle cx="298" cy="64" fill="none" r="16" stroke="#4cd45b" stroke-width="3.5"></circle><circle cx="298" cy="64" fill="none" r="16" stroke="#4cd7eb" stroke-dasharray="5 5" stroke-width="3.5"></circle></svg></div><p>新形成的囊泡同时具有两种膜脂标记。</p></div></div></div></div>
+<p>以上为荧光实验判读示意，颜色及颗粒数量不是原始数据。</p>
+<p>这个实验说明，人工磷脂代谢能够控制膜结构的转换，使原本相互独立的膜组分发生混合，并在之后重新形成囊泡。（文件：34 - Fra25 - ChemRxiv预印本 - Abiotic lipid metabolism and membrane plasticity.pdf）</p>
+<p>需要特别区分：这里证明的是<strong>膜脂交换</strong>，不是遗传物质交换，也不能证明原始囊泡内部的全部水溶性内容物都得到了保留。</p>
+<hr/>
+<h4>08 全文核心机制总结</h4>
+<div><div><div><div><svg viewbox="0 0 350 340" width="100%" xmlns="http://www.w3.org/2000/svg"><defs><marker id="sumarr" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3"><path d="M0 0 L6 3 L0 6Z" fill="#7a8790"></path></marker></defs><rect fill="#f4e4be" height="38" rx="7" width="150" x="100" y="8"></rect><text fill="#805c24" font-size="12" text-anchor="middle" x="175" y="24">外部化学驱动</text><text fill="#805c24" font-size="10" text-anchor="middle" x="175" y="38">HATU</text><path d="M175 46 L175 65" marker-end="url(#sumarr)" stroke="#7a8790"></path><rect fill="none" height="95" rx="8" stroke="#91a7ba" width="242" x="54" y="69"></rect><circle cx="92" cy="110" fill="#4297c6" r="7"></circle><path d="M92 117 Q85 129 92 143" fill="none" stroke="#9270bb" stroke-width="3"></path><path d="M123 113 Q116 129 123 143" fill="none" stroke="#d36d60" stroke-width="3"></path><circle cx="259" cy="110" fill="#4297c6" r="7"></circle><path d="M256 117 Q248 129 256 143" fill="none" stroke="#9270bb" stroke-width="3"></path><path d="M262 117 Q270 129 262 143" fill="none" stroke="#d36d60" stroke-width="3"></path><path d="M139 102 L236 102" marker-end="url(#sumarr)" stroke="#7a8790"></path><path d="M237 141 L140 141" marker-end="url(#sumarr)" stroke="#7a8790"></path><text fill="currentColor" font-size="11" text-anchor="middle" x="187" y="94">合成</text><text fill="currentColor" font-size="11" text-anchor="middle" x="187" y="134">水解</text><path d="M175 164 L175 183 L57 183 L57 206 M175 183 L175 206 M175 183 L293 183 L293 206" fill="none" marker-end="url(#sumarr)" stroke="#7a8790"></path><circle cx="57" cy="248" fill="#d7edf5" r="30" stroke="#4297c6" stroke-width="5"></circle><circle cx="47" cy="240" fill="#4297c6" r="3"></circle><circle cx="65" cy="251" fill="#4297c6" r="3"></circle><circle cx="47" cy="258" fill="#4297c6" r="3"></circle><circle cx="71" cy="233" fill="#4297c6" r="3"></circle><circle cx="136" cy="237" fill="#9270bb" r="6"></circle><path d="M134 243 l-2 15 M138 243 l2 15" stroke="#9270bb" stroke-width="2"></path><circle cx="151" cy="237" fill="#9270bb" r="6"></circle><path d="M149 243 l-2 15 M153 243 l2 15" stroke="#9270bb" stroke-width="2"></path><circle cx="166" cy="237" fill="#9270bb" r="6"></circle><path d="M164 243 l-2 15 M168 243 l2 15" stroke="#9270bb" stroke-width="2"></path><circle cx="181" cy="237" fill="#9270bb" r="6"></circle><path d="M179 243 l-2 15 M183 243 l2 15" stroke="#9270bb" stroke-width="2"></path><circle cx="196" cy="237" fill="#43a9a2" r="6"></circle><path d="M194 243 l-2 15 M198 243 l2 15" stroke="#43a9a2" stroke-width="2"></path><circle cx="211" cy="237" fill="#43a9a2" r="6"></circle><path d="M209 243 l-2 15 M213 243 l2 15" stroke="#43a9a2" stroke-width="2"></path><circle cx="278" cy="238" fill="#43a9a2" opacity=".7" r="18"></circle><circle cx="303" cy="253" fill="#9270bb" opacity=".7" r="24"></circle><g fill="currentColor" font-size="12" text-anchor="middle"><text x="57" y="302">膜结构维持</text><text x="175" y="302">分子自选择</text><text x="293" y="302">相变与融合</text></g><g fill="currentColor" font-size="10" opacity=".7" text-anchor="middle"><text x="57" y="319">Figure 2</text><text x="175" y="319">Figure 3</text><text x="293" y="319">Figure 4</text></g></svg><p>全文机制总览：同一个人工磷脂代谢原理，被用于三个不同的功能实验。</p></div></div></div></div>
+<p>作者建立的是一条从微观化学反应到宏观组织行为的机制链。</p>
+<p>微观层面控制分子的生成与分解，中观层面改变膜材料的组成与数量，宏观层面表现为膜的持续存在、形态变化和组分交换。</p>
+<p>这是本文最有价值的研究思路。</p>
+<hr/>
+<h4>09 论文究竟证明了什么，又没有证明什么？</h4>
+<div><table>
+<thead>
+<tr>
+<th>科学命题</th>
+<th>证据评价</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>人工磷脂能够自组装形成膜</td>
+<td>已证明</td>
+</tr>
+<tr>
+<td>磷脂能够反复合成与分解</td>
+<td>已证明</td>
+</tr>
+<tr>
+<td>外部化学驱动有助于维持膜的封装功能</td>
+<td>已证明</td>
+</tr>
+<tr>
+<td>不同磷脂能够发生选择性富集</td>
+<td>已证明</td>
+</tr>
+<tr>
+<td>代谢可以调节膜的相变</td>
+<td>已证明</td>
+</tr>
+<tr>
+<td>代谢可以促进不同膜之间的脂质交换</td>
+<td>已证明</td>
+</tr>
+<tr>
+<td>每个原始囊泡能够持续自我修复</td>
+<td>尚未充分证明</td>
+</tr>
+<tr>
+<td>系统能够自主获取和利用环境能量</td>
+<td>未证明</td>
+</tr>
+<tr>
+<td>系统具有内生自催化反馈网络</td>
+<td>未证明</td>
+</tr>
+<tr>
+<td>系统能够无限期维持</td>
+<td>未证明</td>
+</tr>
+<tr>
+<td>系统能够自主繁殖和遗传</td>
+<td>未证明</td>
+</tr>
+<tr>
+<td>系统能够发生达尔文进化</td>
+<td>未证明</td>
+</tr>
+</tbody></table>
+</div>
+<h5>局限一：化学驱动依赖研究人员</h5>
+<p>HATU需要从外部添加。</p>
+<p>系统尚不具备自主生成或再生HATU的能力，也没有建立一个能够根据膜损伤程度主动调节燃料利用的反馈机制。</p>
+<h5>局限二：化学循环存在不可逆损耗</h5>
+<p>Figure 2C中每轮重新合成的磷脂峰值不断下降。</p>
+<p>这表明系统存在副反应和物质损耗。要实现更长时间的持续维持，还需要处理原料补充、副产物积累等问题。</p>
+<h5>局限三：没有充分建立个体连续性</h5>
+<p>膜材料重新合成，可能使原有结构得到维持，也可能在某些条件下使新结构重新形成。</p>
+<p>这两者在生命起源研究中的意义不同。</p>
+<p>真正证明组织的连续自我维持，需要追踪同一对象的结构、物质通量和封装功能。</p>
+<h5>局限四：不等同于真实的前生物化学</h5>
+<p>论文采用人工设计的分子、现代偶联剂以及受控实验条件。</p>
+<p>它证明的是一种人工代谢机制的可行性，而不是证明早期地球上的原始生命一定通过同样的化学路径形成。</p>
+<hr/>
+<h4>10 从这篇论文可以学习哪些科研方法？</h4>
+<h5>10.1 不要直接研究过于复杂的生命现象</h5>
+<p>作者没有试图在同一个系统中同时实现膜、代谢、遗传、繁殖和进化。</p>
+<p>而是集中解决一个可验证的问题：<strong>简单化学反应网络能否赋予人工膜动态可塑性？</strong></p>
+<p>随后围绕该问题逐步建立证据。</p>
+<h5>10.2 先证明微观机制，再证明宏观功能</h5>
+<p>本文的实验逻辑非常清楚：</p>
+<div><table>
+<thead>
+<tr>
+<th>实验阶段</th>
+<th>需要证明的事情</th>
+<th>证据类型</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>化学机制</td>
+<td>分子能够合成和分解</td>
+<td>色谱</td>
+</tr>
+<tr>
+<td>结构形成</td>
+<td>生成的是膜囊泡</td>
+<td>电子显微镜</td>
+</tr>
+<tr>
+<td>功能维持</td>
+<td>膜能够保留内部物质</td>
+<td>荧光对照</td>
+</tr>
+<tr>
+<td>组成调节</td>
+<td>稳定组分能够富集</td>
+<td>浓度比例</td>
+</tr>
+<tr>
+<td>形态调节</td>
+<td>代谢能够控制相变</td>
+<td>显微成像</td>
+</tr>
+<tr>
+<td>功能扩展</td>
+<td>不同膜之间发生组分交换</td>
+<td>双荧光标记</td>
+</tr>
+</tbody></table>
+</div>
+<p>每个实验都有一个明确的科学问题，并且具有相应的测量手段。</p>
+<h5>10.3 区分静态稳定与动态自维持</h5>
+<div><div><div><div><svg viewbox="0 0 350 208" width="100%" xmlns="http://www.w3.org/2000/svg"><g><circle cx="88" cy="84" fill="#d9eaf4" r="46" stroke="#7293ab" stroke-width="8"></circle><text fill="#335975" font-size="12" text-anchor="middle" x="88" y="88">结构稳定</text><text fill="currentColor" font-size="12" text-anchor="middle" x="88" y="151">静态稳定</text><text fill="currentColor" font-size="10" text-anchor="middle" x="88" y="168">材料几乎不变化</text></g><g><circle cx="262" cy="84" fill="#d9eaf4" r="46" stroke="#4297c6" stroke-width="8"></circle><path d="M234 30 L245 47 M238 42 L245 47 L245 39" fill="none" stroke="#31855f" stroke-width="2.5"></path><path d="M294 117 L312 136 M304 133 L312 136 L310 128" fill="none" stroke="#cc725d" stroke-width="2.5"></path><text fill="#31855f" font-size="10" x="201" y="20">新材料进入</text><text fill="#cc725d" font-size="10" text-anchor="middle" x="305" y="147">材料流失</text><text fill="#335975" font-size="12" text-anchor="middle" x="262" y="88">结构稳定</text><text fill="currentColor" font-size="12" text-anchor="middle" x="262" y="168">动态维持</text><text fill="currentColor" font-size="10" text-anchor="middle" x="262" y="185">材料持续更新</text></g><line opacity=".15" stroke="currentColor" x1="175" x2="175" y1="20" y2="190"></line></svg><p>科研概念示意图：相同的宏观稳定现象，可以来源于完全不同的微观机制。</p></div></div></div></div>
+<p>如果未来使用计算机研究类似的复杂系统，仅仅观察到一个膜结构存在很长时间，无法证明它具有代谢驱动的自维持能力。</p>
+<p>还应当同时测量膜材料的生成速率、分解速率、材料交换、个体结构连续性，以及停止供能之后的变化。</p>
+<p>这是本文对于计算仿真研究尤其重要的启示。</p>
+<hr/>
+<h4>11 读完论文后的知识自测</h4>
+<div><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>参考答案</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>为什么作者故意让磷脂容易分解？</td>
+<td>为了建立可反复发生的代谢循环，研究动态维持。</td>
+</tr>
+<tr>
+<td>HATU起什么作用？</td>
+<td>驱动脂肪酸活化与磷脂合成，本身会被消耗。</td>
+</tr>
+<tr>
+<td>Figure 2D为什么重要？</td>
+<td>通过供给与不供给HATU的对照，验证膜的封装功能能够得到维持。</td>
+</tr>
+<tr>
+<td>为什么3b逐渐富集？</td>
+<td>其水解速度较慢，在反复代谢循环中具有相对保留优势。</td>
+</tr>
+<tr>
+<td>为什么囊泡能够转化为海绵相？</td>
+<td>磷脂合成改变了混合脂质的组成和组装性质。</td>
+</tr>
+<tr>
+<td>作者制造生命了吗？</td>
+<td>没有，作者实现了人工膜的若干类生命动态特性。</td>
+</tr>
+</tbody></table>
+</div>
+<hr/>
+<h4>12 最终评价</h4>
+<p>这篇论文的重要贡献，不是发现磷脂能够形成囊泡，而是将<strong>化学代谢网络与膜组织的物理行为联系起来</strong>。</p>
+<p>它证明了即使没有天然酶系统、遗传信息和复杂细胞器，简单的化学反应网络也能产生若干具有生命特征的组织行为。</p>
+<p>其真正尚未解决的问题，是如何从依赖外部人工控制的化学维持系统，进一步发展为具有内生调控、持续物质周转与个体连续性的自主组织系统。</p>
+<hr/>
+<h5>Paper Visual Review V4 执行说明</h5>
+<p>本次独立读取了预印本核心正文及全部四幅主图和图注，没有沿用此前的精读样稿。实际完成情况如下：</p>
+<div><table>
+<thead>
+<tr>
+<th>验收项目</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>原文核心正文阅读</td>
+<td>完成</td>
+</tr>
+<tr>
+<td>四幅主图原始内容检查</td>
+<td>完成</td>
+</tr>
+<tr>
+<td>前置知识递归讲解</td>
+<td>完成</td>
+</tr>
+<tr>
+<td>教学机制示意图</td>
+<td>完成</td>
+</tr>
+<tr>
+<td>实验组与对照组解释</td>
+<td>完成</td>
+</tr>
+<tr>
+<td>实验结论与证据边界</td>
+<td>完成</td>
+</tr>
+<tr>
+<td>补充材料独立阅读</td>
+<td>未完成</td>
+</tr>
+<tr>
+<td>正式版全文对读</td>
+<td>未完成</td>
+</tr>
+<tr>
+<td>原始图精确裁切嵌入</td>
+<td>未完成，使用原图检索展示</td>
+</tr>
+<tr>
+<td>SVG栅格化为PNG</td>
+<td>未完成，本次为网页内直接绘制</td>
+</tr>
+<tr>
+<td>V4完整工程及盲读验收</td>
+<td>未执行</td>
+</tr>
+</tbody></table>
+</div>
+<p>因此，本次属于网页端可视化精读，尚不能声称完全通过 Paper Visual Review V4 的正式工程验收标准。</p>
+</div></body></html>

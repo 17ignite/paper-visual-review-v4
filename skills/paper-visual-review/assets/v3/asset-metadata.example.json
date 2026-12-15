@@ -1,0 +1,18 @@
+{
+  "example_only": true,
+  "paper_id": "EXAMPLE_REPLACE",
+  "plan_id": "V002",
+  "kind": "explanatory",
+  "subtype": "mechanism",
+  "source_document": "main",
+  "pdf_page": 6,
+  "source_label": "Equation (4)",
+  "bbox": null,
+  "basis": "原文一阶自催化反应式；教学示意，不是实验数据",
+  "generator": "programmatic",
+  "width": null,
+  "height": null,
+  "sha256": null,
+  "asset_path": null,
+  "parent_asset": null
+}
