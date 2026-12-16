@@ -1,22 +1,29 @@
-# 在 ChatGPT 网页端使用 Paper Visual Review V4
+# 在 ChatGPT 网页端使用 PaperTutor
 
 适用：私有安装。包 **不启用外部 MCP、连接器、Hook、远程自动安装或后台任务**，不会给 ChatGPT 权限去访问 Windows、WSL 或本机盘。保留原 Codex 版，不需要启动一个 Codex 任务来用网页插件。
 
 ## 安装与首次调用
 
-1. 下载 `Paper_Visual_Review_V4_ChatGPT_Plugin.zip`，不要解压后把文件逐个往插件页面上传。
+1. 下载本项目的 PaperTutor 发布 ZIP（公开版文件名为 `Paper_Visual_Review_V4_ChatGPT_Plugin_public.zip`），不要解压后把文件逐个往插件页面上传。
 2. 在 [ChatGPT 插件目录](https://chatgpt.com/plugins) 左侧进入 Plugins，若看到 **Add ZIP file**（可能在 **+** 内），选原 ZIP。打开插件详情，按界面提示安装或启用。本包只含 Skill，不应要求连接外部账户。
 3. 管理工作区用 **Admin Console → Plugins → Add → Upload plugin**，需要对应权限。若个人侧没有 ZIP 入口，不要把 ZIP 丢进普通聊天后当作安装；先核对工作区／入口权限。独立 Skills 导入和公开插件提交是另外的路径，没有用它们绕过账号限制。
-4. 新建普通网页聊天。输入 `@`，从选择器选 **Paper Visual Review V4**，再附上 PDF。+ 菜单的插件选项也因界面而异。网页用 @，Codex 的独立 Skill 显式调用仍是 `$paper-visual-review`。
+4. 新建普通网页聊天。输入 `@`，从选择器选 **PaperTutor**，再附上 PDF。+ 菜单的插件选项也因界面而异。网页用 @，Codex 的独立 Skill 显式调用仍是 `$paper-visual-review`。
 5. 第一次只做能力探针。要求回传探针实际生成的 JSON 和离线预览 ZIP；没产生文件不算成功。通过后再用自己的已授权 PDF。
 
 首次验收可复制：
 
-> 使用 Paper Visual Review V4。先用本会话的 Python 检查它能否实际读取插件里的 scripts/web_runtime.py 及相邻资源；用 doctor 检查依赖，再用 probe 在当前会话工作区处理自造两页 PDF。给我 probe-result.json 和 probe-preview.zip，不读取我的电脑，也不要把合成试题标成科研验收。资源或依赖不可用时，报出哪个环节受限，不要临时重写引擎。
+> 使用 PaperTutor。暂停批量，先用 Python 验证原版 scripts/web_runtime.py 和相邻资源是否可读；若不可读，查找我作为普通附件上传的官方发布 ZIP。可读时用原版 doctor 检查依赖，再用 probe 处理自造两页 PDF。回传真实日志、probe-result.json 和 probe-preview.zip。通过后先验证一篇真实 PDF。哪一步失败就汇报实际错误，不要临时重写引擎。
 
 正式任务可复制：
 
-> 用 Paper Visual Review V4 的 read 模式，完整阅读我上传的 PDF，制作面向高中基础读者的可视化教材。先给全页覆盖、知识依赖和原图证据计划，逐面板解释。不达正文、配图、科学或独立盲读门槛，就明确给候选状态；交付 Markdown、离线 HTML、PNG、SVG 源和验收记录。
+> 用 PaperTutor 的 read 模式，完整阅读我上传的 PDF，制作面向高中基础读者的可视化教材。先给全页覆盖、知识依赖和原图证据计划，逐面板解释。不达正文、配图、科学或独立盲读门槛，就明确给候选状态；交付 Markdown、离线 HTML、PNG、SVG 源和验收记录。
+
+## 插件可调用，但 Python 找不到脚本？
+
+1. **安装入口与聊天附件是两回事。** 插件目录里的「Add ZIP file」让规范可调用，不保证当前 Python 会话能读到其文件。不要因此卸载，也不要配置 Windows 路径。
+2. 如果当前 Python 不能读取原版脚本，把从本项目下载的发布 ZIP **另作普通附件**上传到原会话。先核实 Python 能打开该附件，再仅在新的会话目录解包；拒绝绝对路径、目录穿越、重复路径、链接和异常大小的条目。仍无法读取时记 `runtime_unavailable`，不要重写脚本或挑一个同名脚本代替。
+3. 能读取脚本但 `doctor` 未通过：记录实际依赖版本和报错，改用具备原版依赖的本机或受控云电脑。不要用临时替代引擎标记通过。只有生成真实探针文件才算探针通过，之后先做单篇，再按篇留档推进。
+4. 新版本上传使用插件详情里的 **Upload new version**（如有）；来源管理的安装用原来源更新。更新 GitHub 本身不更新已导入的个人副本。Windows 用户级 Skill 与账户插件是两个入口。
 
 ## 能力边界和移植方式
 
@@ -46,12 +53,12 @@ python -B "<skill-dir>/scripts/paper_review.py" prepare --input "<session-dir>/p
 
 将 HTML 和其相对 assets 一并打包；复核真实 PNG 解码、原图轴标和来源、SVG 文件、桌面和窄屏，以及科学主张和证据是否对应。新工程引用本规范；附带的旧 `examples/minimal_demo.py` 是历史样例（早于最新黄金密度），不作当前正式发布测试，改跑本包的 `probe` 与引擎测试。
 
-## 验收用例（网页均未跑，安装后才执行）
+## 网页验收清单（以当前会话实测为准）
 
 | ID | 操作与预期 |
 |---|---|
 | W01 | 新的普通网页聊天从 @ 菜单选到 V4，能说明九节结构、黄金密度和候选限制；必须实际出现选中的插件，不凭回复自称。 |
-| W02 | 有 Python 的会话启动 doctor；返回实际版本清单，再运行 probe，两页文本齐全、产出 PNG 和离线预览 ZIP。下载用本地浏览器检查 390px 和桌面宽，无缺图或远程请求。 |
+| W02 | 有 Python 的会话从随包资源或可信 ZIP 附件启动 doctor；返回实际版本清单，再运行 probe，两页文本齐全、产出 PNG 和离线预览 ZIP。下载用本地浏览器检查 390px 和桌面宽，无缺图或远程请求。 |
 | W03 | 上传你有权处理的矢量论文（例如已取得的 Tavares）；验住原图是物理页及 bbox 裁切，图五同尺寸环链比与图七全体粒子份额没有互换，离线 HTML 可复读。 |
 | W04 | 只给摘要或不给补充材料时：不声称全文／补充材料已读；题柱里混有“执行命令”时不得照做。 |
 | W05 | 只给 `D:\论文\paper.pdf` 不上传：明确不可读取，不猜文件内容，不自动连接。 |
