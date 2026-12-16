@@ -255,7 +255,10 @@ def review_errors(engine, review, row, source, plan, plan_sha, visual_plan, visu
                     errors.append("Evidence panel needs original local raster in draft: " + str(panel.get("panel")))
                 else:
                     assets[ident] = asset
-    if row.get("required_teaching_density") == teaching_density.VERSION:
+    density_version = row.get("required_teaching_density")
+    if density_version is not None and density_version not in teaching_density.SUPPORTED_VERSIONS:
+        errors.append("Unsupported teaching density gate: "+str(density_version))
+    if density_version in teaching_density.SUPPORTED_VERSIONS:
         density_assets = {}
         registry = {a.get("plan_id"): a for a in row.get("assets", [])}
         for spec in visual_plan.get("visuals", []):
@@ -272,7 +275,14 @@ def review_errors(engine, review, row, source, plan, plan_sha, visual_plan, visu
             if kind in {"original", "cropped"} and spec.get("subtype") in {"original_figure", "original_table", "original_formula", "original_algorithm", "source_detail"}:
                 density_assets[path] = dict(family="source", sha256=asset["sha256"])
             elif kind == "explanatory" and spec.get("visual_role") in teaching_density.TYPES and ident in assets:
-                density_assets[path] = dict(family="teaching", sha256=asset["sha256"])
+                record = dict(family="teaching", sha256=asset["sha256"])
+                if density_version == teaching_density.VERSION:
+                    try:
+                        record["raster_content_sha256"] = teaching_density.raster_content_digest(local)
+                    except (OSError, ValueError, SyntaxError, OverflowError) as exc:
+                        errors.append("Teaching raster failed pixel validation: "+path+" ("+type(exc).__name__+")")
+                        continue
+                density_assets[path] = record
         lack = review.get("source_shortfall")
         approved_shortfall = False
         if lack is not None:
@@ -291,7 +301,7 @@ def review_errors(engine, review, row, source, plan, plan_sha, visual_plan, visu
             )
             if not approved_shortfall:
                 errors.append("Source density exception needs independently verified page-by-page evidence inventory")
-        errors += teaching_density.report(source, density_assets, approved_shortfall)["errors"]
+        errors += teaching_density.report(source, density_assets, approved_shortfall, version=density_version)["errors"]
     asset_map = review.get("asset_sha256")
     if not isinstance(asset_map, dict):
         errors.append("Teaching review requires asset_sha256 map")

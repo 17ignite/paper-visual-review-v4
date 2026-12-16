@@ -17,7 +17,7 @@
         "category": "Productivity",
         "composerIcon": "./assets/pvr-icon.svg",
         "defaultPrompt": [
-          "用 PaperTutor 完整阅读我上传的一篇 PDF，输出有原图页码、教学图和证据边界的中文图文教材。",
+          "用 PaperTutor 完整阅读我上传的一篇 PDF，输出有至少 13 张独立教学图、原图物理页码和证据边界的中文图文教材。",
           "先确认当前 Python 能读取原版引擎，运行 doctor 和 probe；找不到脚本时，说明如何附上官方发布 ZIP。"
         ],
         "developerName": "Ignite",
@@ -35,5 +35,5 @@
     "paper-review"
   ],
   "name": "paper-visual-review-v4",
-  "version": "4.1.1"
+  "version": "4.2.0"
 }

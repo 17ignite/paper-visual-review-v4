@@ -224,6 +224,54 @@ class V4Tests(unittest.TestCase):
         files = {p: dict(family="teaching", sha256="same") for p in ("assets/a.png","assets/b.png","https://example.org/image.png")}
         self.assertEqual(teaching_density.metrics(raw.replace("前置知识标题","前置知识"), files), {"前置知识":[2,1,0], "mechanism":[2,0,0]})
 
+    def test_density_v2_at_least_13_preserves_legacy_11(self):
+        section_titles = (
+            "论文概览与核心发现", "前置知识", "研究背景与价值",
+            "已有方法与研究缺口", "整体方法与研究路线",
+            "核心机制｜算例", "实验设计与结果｜原始证据", "创新点与贡献", "全文总结",
+        )
+        sections, assets = {}, {}
+        for pos, (title, (_, text_band, fig_band, evidence_band)) in enumerate(zip(section_titles, teaching_density.RULES)):
+            sections[pos] = [f"## {title}", "析" * (text_band[0] + 100)]
+            for family, n in (("teaching", fig_band[0]), ("source", evidence_band[0])):
+                for k in range(n):
+                    path = f"assets/{family}{pos}{k}.png"
+                    assets[path] = dict(family=family, sha256=path)
+                    sections[pos].append(f"![]({path})")
+        def add(family, n, digest=None, raster=None):
+            path = f"assets/{family}-extra-{n}.png"
+            assets[path] = dict(family=family, sha256=digest or path, raster_content_sha256=raster)
+            sections[6].append(f"![]({path})")
+        def source():
+            return "\n\n".join("\n\n".join(x) for x in sections.values())
+        for k in range(2):
+            add("source", k)
+        self.assertEqual(teaching_density.report(source(), assets)["totals"][1], 11)
+        self.assertEqual(teaching_density.report(source(), assets, version=teaching_density.LEGACY_VERSION)["errors"], [])
+        self.assertIn("全文教学图不足：11 < 13", teaching_density.report(source(), assets)["errors"])
+        add("teaching", 1, raster="one")
+        add("teaching", 2, raster="one")  # different files displaying the same pixels
+        self.assertIn("全文教学图不足：12 < 13", teaching_density.report(source(), assets)["errors"])
+        add("teaching", 3, raster="two")
+        self.assertEqual(teaching_density.report(source(), assets)["totals"][1], 13)
+        self.assertEqual(teaching_density.report(source(), assets)["errors"], [])
+
+    def test_density_v2_pixel_digest_ignores_png_reencoding(self):
+        first, second = self.root / "first.png", self.root / "second.png"
+        im = Image.new("RGB", (50, 60), "blue")
+        im.save(first, compress_level=0)
+        im.save(second, compress_level=9)
+        self.assertNotEqual(e.filehash(first), e.filehash(second))
+        self.assertEqual(teaching_density.raster_content_digest(first), teaching_density.raster_content_digest(second))
+        im.putpixel((0, 0), (0, 255, 0))
+        im.save(second)
+        self.assertNotEqual(teaching_density.raster_content_digest(first), teaching_density.raster_content_digest(second))
+
+    def test_density_unknown_gate_fails_closed(self):
+        row, _, _, review, source, _, _ = self.fixture()
+        row["required_teaching_density"] = "unknown"
+        self.assertIn("Unsupported teaching density gate: unknown", self.bound_errors(row, review, source))
+
     def test_failed_answer_cannot_be_hidden_by_unit_pass(self):
         row, _, _, review, source, _, _ = self.fixture()
         review["unit_reviews"][0]["questions"][0]["result"] = "failed"

@@ -36,8 +36,11 @@ def versions():
             found[package]={"found":n,"want":wanted or ">=10,<13","ready":ok}
         except (ImportError, OSError, ValueError) as exc:
             found[package]={"ready":False,"error":type(exc).__name__}
+    import teaching_density
+    density = {"version":teaching_density.VERSION,"min_independent_teaching_figures":teaching_density.BANDS[1][0]}
     return {"python":platform.python_version(),"platform":platform.system(),
             "architecture":platform.machine(),"dependencies":found,
+            "teaching_density":density,
             "ready":sys.version_info>=(3,11) and all(x["ready"] for x in found.values())}
 
 def output(obj):
@@ -117,6 +120,7 @@ def probe(work):
     doc_cache=out/row["cache_path"]
     raw=(doc_cache/"fulltext.md").read_text(encoding="utf-8")
     assert all(f"unique sentinel page {i} of 2" in raw for i in (1,2))
+    assert row["required_teaching_density"] == teaching_density.VERSION
     before=digest(doc_cache/"fulltext.md")
     cli("prepare","--input",src,"--output",out,"--mode","read")
     again=json.loads(manifest_path.read_text(encoding="utf-8"))["papers"]
@@ -136,6 +140,7 @@ def probe(work):
     markdown="## 02 前置知识\n\n合成材料示例，不作科学结论。\n\n![教学图](assets/state.png)\n\n![证据图]("+cropped["asset_path"]+")\n\n合成 PDF 物理页 2；公式示例 $2+3=5$。"
     negative=teaching_density.report(markdown,{"assets/state.png":{"family":"teaching","sha256":digest(png)}})
     assert len(negative["errors"])>=10
+    assert "全文教学图不足：1 < 13" in negative["errors"]
     for invalid in (
         b'<svg xmlns="http://www.w3.org/2000/svg"><script>alert(1)</script></svg>',
         b'<svg xmlns="http://www.w3.org/2000/svg"><use href="https://example.org/a.svg#x"/></svg>',
@@ -143,7 +148,8 @@ def probe(work):
         try: svg_bytes(invalid)
         except ValueError: continue
         raise AssertionError("Unsafe SVG was accepted")
-    receipts["negative_checks"]={"short_draft_blocks":len(negative["errors"]),"unsafe_svg_cases_rejected":3}
+    receipts["negative_checks"]={"short_draft_blocks":len(negative["errors"]),"unsafe_svg_cases_rejected":3,
+                                 "min_independent_teaching_figures":teaching_density.BANDS[1][0]}
     html=e.render(markdown,"合成离线检查页",profile=4)
     assert "<math" in html and "<script" not in html and "<svg" not in html
     for path in re.findall(r'<img[^>]+src="([^"]+)"',html):
