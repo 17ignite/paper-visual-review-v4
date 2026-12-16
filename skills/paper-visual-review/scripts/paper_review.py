@@ -827,12 +827,12 @@ def record_failure(args, out, m, row):
 def cli():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True)
-    for name in ["prepare", "crop", "commit", "fail", "render", "validate", "status", "package", "plan", "register-asset", "teaching-plan", "teaching-review"]:
+    for name in ["prepare", "crop", "commit", "fail", "render", "validate", "status", "package", "deliver", "delivery-scratch", "plan", "register-asset", "teaching-plan", "teaching-review"]:
         p = sub.add_parser(name)
         p.add_argument("--output", help="Exact output root; config output_dir accepted for prepare", required=name != "prepare")
         if name in {"crop", "commit", "fail", "plan", "register-asset", "teaching-plan", "teaching-review"}:
             p.add_argument("--paper", required=True, help="SHA-256 prefix paper ID in manifest")
-        elif name in {"render", "validate", "status", "package"}:
+        elif name in {"render", "validate", "status", "package", "deliver"}:
             p.add_argument("--paper", help="Omit for every committed report")
         if name == "prepare":
             p.add_argument("--paper", help="Target one existing paper ID; required with --force")
@@ -871,6 +871,10 @@ def cli():
                 p.add_argument("--" + flag)
         if name == "package":
             p.add_argument("--zip-path", "--destination", dest="zip_path", help="New ZIP path; existing ZIPs are protected")
+        if name == "deliver":
+            p.add_argument("--destination", required=True, help="Separate reading directory, outside engine workspace")
+            p.add_argument("--zip-path", help="Optional new reading ZIP; only per-paper HTML, MD and referenced assets")
+            p.add_argument("--scratch-id", help="Clean recognized disposable previews (not evidence) only after successful export")
         if name == "fail":
             p.add_argument("--stage", choices=["plan", "review", "figures", "commit", "qa"], required=True)
             p.add_argument("--message", required=True, help="Actual failure reason; committed files are preserved")
@@ -892,6 +896,15 @@ def cli():
                 raise ValueError("Job/mode selector mismatch")
         if args.command == "prepare":
             prepare(args, out, m)
+        elif args.command == "delivery-scratch":
+            import delivery
+            path = delivery.make_scratch(sys.modules[__name__], out)
+            print(json.dumps(dict(scratch_id=path.name, path=str(path)), ensure_ascii=False))
+        elif args.command == "deliver":
+            import delivery
+            rows = ([m["papers"][args.job]] if args.job else v3.choose(m, args.paper, args.mode)
+                    if args.paper or args.mode else [r for r in m["papers"].values() if r["status"] in COMPLETE])
+            delivery.deliver(sys.modules[__name__], out, rows, args.destination, args.zip_path, args.scratch_id)
         elif args.command == "status":
             selected = [m["papers"][args.job]] if args.job else v3.choose(m,args.paper,args.mode) if args.paper or args.mode else list(m["papers"].values())
             print(json.dumps(dict(m, papers={r.get("job_id",r["paper_id"]):r for r in selected}), ensure_ascii=False, indent=2))

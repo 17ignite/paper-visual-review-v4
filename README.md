@@ -50,3 +50,9 @@ python -B scripts/paper_review.py --help
 ## 开发和发布
 
 `skills/paper-visual-review/` 是同源 Skill；`plugin.json` 与 `.codex-plugin/plugin.json` 分别供便携插件和兼容入口读取。从干净检出运行 `python tools/package_public.py` 重建公开 ZIP；不提交私人安装包、论文 PDF 或会话缓存。代码许可见 [LICENSE](LICENSE)，不授予第三方论文、图片或商标的再分发权。
+
+### 干净的日常阅读交付
+
+4.3.0 起，把工作区与阅读目录分开。验收后运行
+`python -B scripts/paper_review.py deliver --output WORK --destination READING_DIR`。
+每篇目录只含同名 HTML、Markdown 和正文实际引用的 `assets/`。加 `--zip-path PaperTutor_reading.zip` 可在网页端交付同结构的离线阅读包。工作区的原始证据、源 SVG、独立盲读和续跑数据仍保留；验收自建临时预览在交付成功后清理，未知文件、手改文件和旧版本不覆盖。完整选项见 Skill 文档。

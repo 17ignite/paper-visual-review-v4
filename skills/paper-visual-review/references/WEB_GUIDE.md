@@ -75,3 +75,7 @@ python -B "<skill-dir>/scripts/paper_review.py" prepare --input "<session-dir>/p
 
 此为公开源码渠道，黄金样稿只保留用户授权的教学内容和示意，第三方原图不分发；缺原证据的示例不能当作完整正式回归。用户本人另有完整私有 ZIP。保持原始证据标准不变，正式任务从用户有权取得的 PDF 重新裁切。
 
+
+## 4.3.0 阅读版交付和清理
+
+`prepare --output` 使用独立会话工作目录；完成原有全文、引擎和双宽门槛之后，再用 `deliver --output WORK --destination READING_DIR --zip-path PAPER_READING.zip`。将阅读 ZIP 交付给用户，每篇只包含配对的 HTML、Markdown 和正文引用的 assets；它不包含下载原文、源 SVG、盲读记录、日志或预览。原始材料、源 SVG 和 QA 留在会话工作区／审计归档，可续跑。需要清理临时预览时先从 `delivery-scratch --output WORK` 获取独占目录和 scratch_id，只放可丢弃预览，并向 `deliver` 传 `--scratch-id`；成功后仅清理已知文件。不要删除用户文件，也不要把探针或工作区 ZIP 说成已验收论文。

@@ -41,6 +41,7 @@ def versions():
     return {"python":platform.python_version(),"platform":platform.system(),
             "architecture":platform.machine(),"dependencies":found,
             "teaching_density":density,
+            "reading_delivery":{"layout":"per_paper_html_md_assets_v1","command":"deliver"},
             "ready":sys.version_info>=(3,11) and all(x["ready"] for x in found.values())}
 
 def output(obj):
