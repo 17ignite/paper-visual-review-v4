@@ -24,7 +24,7 @@ class ReadingDelivery(unittest.TestCase):
         self.row = dict(title="Synthetic", year="2026", paper_id="abcdef123456",
                         status="completed_with_limitations", md_path="old.md", html_path="old.html",
                         report_profile_version=4, generated_md_sha256=e.digest(self.source.encode()))
-        (self.work / "old.md").write_text(self.source, encoding="utf-8")
+        (self.work / "old.md").write_text(self.source, encoding="utf-8", newline="")
         (self.work / "old.html").write_text(e.render(self.source, "Synthetic", 4), encoding="utf-8")
         (self.work / "assets" / "teach.png").write_bytes(b"registered raster")
         (self.work / "assets" / "unused.png").write_bytes(b"unrelated")
